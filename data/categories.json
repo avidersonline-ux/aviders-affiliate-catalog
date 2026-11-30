@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "generatedAt": "2026-11-28T23:39:04.114Z",
-  "effectiveDate": "2026-11-29",
+  "generatedAt": "2026-11-30T00:07:37.893Z",
+  "effectiveDate": "2026-11-30",
   "total": 19,
   "categories": [
     {
@@ -126,8 +126,8 @@
     {
       "id": "sports",
       "name": "Sports",
-      "offerCount": 189,
-      "couponCount": 60,
+      "offerCount": 188,
+      "couponCount": 59,
       "dealCount": 129
     },
     {
