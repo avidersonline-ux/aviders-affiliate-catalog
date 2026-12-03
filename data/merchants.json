@@ -1,8 +1,8 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-02T15:05:42.362Z",
-  "effectiveDate": "2026-12-02",
-  "total": 289,
+  "generatedAt": "2026-12-03T19:30:40.263Z",
+  "effectiveDate": "2026-12-04",
+  "total": 286,
   "merchants": [
     {
       "id": "acer",
@@ -56,9 +56,9 @@
       "id": "airindia",
       "name": "Airindia",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/5622/medium/New_Project_-_2024-03-20T124625.923.png?1710938813",
-      "offerCount": 20,
+      "offerCount": 19,
       "couponCount": 4,
-      "dealCount": 16
+      "dealCount": 15
     },
     {
       "id": "airpaz",
@@ -88,9 +88,9 @@
       "id": "ajio-gram",
       "name": "Ajio Gram",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/9568/medium/download_%2886%29.jpg?1738783392",
-      "offerCount": 10,
+      "offerCount": 9,
       "couponCount": 7,
-      "dealCount": 3
+      "dealCount": 2
     },
     {
       "id": "akasa-air",
@@ -144,9 +144,9 @@
       "id": "bacca-bucci",
       "name": "Bacca Bucci",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/6566/medium/New_Project_-_2024-05-16T111415.561.png?1715858070",
-      "offerCount": 9,
+      "offerCount": 11,
       "couponCount": 0,
-      "dealCount": 9
+      "dealCount": 11
     },
     {
       "id": "baidyanath",
@@ -200,8 +200,8 @@
       "id": "bewakoof",
       "name": "Bewakoof",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/1918/original/New_Project_%2837%29_%281%29.png?1602509750",
-      "offerCount": 26,
-      "couponCount": 12,
+      "offerCount": 25,
+      "couponCount": 11,
       "dealCount": 14
     },
     {
@@ -288,8 +288,8 @@
       "id": "blackberrys",
       "name": "Blackberrys",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/2445/original/logo20250811-880075-lxteaz.jpg?1754903439",
-      "offerCount": 15,
-      "couponCount": 6,
+      "offerCount": 14,
+      "couponCount": 5,
       "dealCount": 9
     },
     {
@@ -304,8 +304,8 @@
       "id": "boat",
       "name": "Boat",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4232/original/New_Project_%2851%29_%281%29.png?1603884221",
-      "offerCount": 15,
-      "couponCount": 11,
+      "offerCount": 14,
+      "couponCount": 10,
       "dealCount": 4
     },
     {
@@ -429,14 +429,6 @@
       "dealCount": 2
     },
     {
-      "id": "cohoom",
-      "name": "Cohoom",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/9472/medium/download_%281%29.png?1733226235",
-      "offerCount": 10,
-      "couponCount": 0,
-      "dealCount": 10
-    },
-    {
       "id": "controlz-world",
       "name": "ControlZ World",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/6632/original/New_Project_-_2025-03-21T114007.202.png?1742537432",
@@ -467,6 +459,14 @@
       "offerCount": 1,
       "couponCount": 0,
       "dealCount": 1
+    },
+    {
+      "id": "crystal-heal",
+      "name": "Crystal Heal",
+      "logoUrl": "https://cdn0.cuelinks.com/campaigns/85392/medium/Crystalheal.png?1796125403",
+      "offerCount": 2,
+      "couponCount": 0,
+      "dealCount": 2
     },
     {
       "id": "decathlon",
@@ -592,17 +592,17 @@
       "id": "expressvpn",
       "name": "ExpressVPN",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/7392/original/New_Project_-_2024-07-30T124632.310.png?1722323805",
-      "offerCount": 30,
+      "offerCount": 24,
       "couponCount": 12,
-      "dealCount": 18
+      "dealCount": 12
     },
     {
       "id": "eyejack",
       "name": "Eyejack",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/41302/original/New_Project_-_2026-03-10T144437.291.png?1773134098",
-      "offerCount": 10,
+      "logoUrl": "https://cdn0.cuelinks.com/campaigns/41302/medium/New_Project_-_2026-03-10T144437.291.png?1773153898",
+      "offerCount": 12,
       "couponCount": 0,
-      "dealCount": 10
+      "dealCount": 12
     },
     {
       "id": "eze-perfume",
@@ -648,8 +648,8 @@
       "id": "fraganote",
       "name": "Fraganote",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/77940/medium/Screenshot_2026-08-17_223737.png?1787006454",
-      "offerCount": 2,
-      "couponCount": 1,
+      "offerCount": 1,
+      "couponCount": 0,
       "dealCount": 1
     },
     {
@@ -683,6 +683,14 @@
       "offerCount": 8,
       "couponCount": 6,
       "dealCount": 2
+    },
+    {
+      "id": "fytika",
+      "name": "Fytika",
+      "logoUrl": "https://cdn0.cuelinks.com/campaigns/14357/medium/New_Project_-_2025-08-08T190143.104.png?1754679718",
+      "offerCount": 7,
+      "couponCount": 3,
+      "dealCount": 4
     },
     {
       "id": "fyva",
@@ -728,9 +736,9 @@
       "id": "godrej-interio",
       "name": "Godrej Interio",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/238/medium/godrej-interio_logo.gif?1352199917",
-      "offerCount": 18,
+      "offerCount": 19,
       "couponCount": 0,
-      "dealCount": 18
+      "dealCount": 19
     },
     {
       "id": "gonoise",
@@ -773,14 +781,6 @@
       "dealCount": 3
     },
     {
-      "id": "hamercop",
-      "name": "Hamercop",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/78107/medium/Screenshot_2026-08-19_211240.png?1787174102",
-      "offerCount": 1,
-      "couponCount": 0,
-      "dealCount": 1
-    },
-    {
       "id": "hammer",
       "name": "Hammer",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4659/original/New_Project_-_2022-03-24T180042.707.png?1648125069",
@@ -800,24 +800,24 @@
       "id": "healthkart",
       "name": "HealthKart",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/847/medium/logo20250811-2184298-1hhpoyh.jpg?1754923584",
-      "offerCount": 24,
-      "couponCount": 23,
+      "offerCount": 23,
+      "couponCount": 22,
       "dealCount": 1
     },
     {
       "id": "helium-10",
       "name": "Helium 10",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/33964/medium/Screenshot_2025-12-16_170741.png?1765904886",
-      "offerCount": 20,
-      "couponCount": 20,
+      "offerCount": 10,
+      "couponCount": 10,
       "dealCount": 0
     },
     {
       "id": "hichkie",
       "name": "Hichkie",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/40441/original/New_Project_-_2026-02-18T155411.411.png?1771410299",
-      "offerCount": 2,
-      "couponCount": 1,
+      "offerCount": 1,
+      "couponCount": 0,
       "dealCount": 1
     },
     {
@@ -904,9 +904,9 @@
       "id": "instax-fujifilm",
       "name": "Instax Fujifilm",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/11191/original/New_Project_-_2025-05-28T172950.517.png?1748433605",
-      "offerCount": 2,
+      "offerCount": 3,
       "couponCount": 0,
-      "dealCount": 2
+      "dealCount": 3
     },
     {
       "id": "iproyal",
@@ -928,9 +928,9 @@
       "id": "itc-hotels",
       "name": "ITC Hotels",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/5490/original/New_Project_-_2023-09-04T131504.420.png?1693813520",
-      "offerCount": 15,
+      "offerCount": 18,
       "couponCount": 0,
-      "dealCount": 15
+      "dealCount": 18
     },
     {
       "id": "jaipur-rugs",
@@ -1008,9 +1008,9 @@
       "id": "kenaz-perfumes",
       "name": "Kenaz Perfumes",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/57577/medium/Screenshot_2026-05-28_101904.png?1779963766",
-      "offerCount": 10,
+      "offerCount": 9,
       "couponCount": 0,
-      "dealCount": 10
+      "dealCount": 9
     },
     {
       "id": "khaddi-natural",
@@ -1064,17 +1064,17 @@
       "id": "kindlife",
       "name": "Kindlife",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/5122/original/logo20250811-2181357-1iyek7o.jpg?1754903712",
-      "offerCount": 14,
+      "offerCount": 13,
       "couponCount": 8,
-      "dealCount": 6
+      "dealCount": 5
     },
     {
       "id": "klook",
       "name": "Klook",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/3553/medium/New_Project_-_2025-05-29T172428.907.png?1748539486",
-      "offerCount": 570,
+      "offerCount": 600,
       "couponCount": 380,
-      "dealCount": 190
+      "dealCount": 220
     },
     {
       "id": "kospet-smartwatch",
@@ -1107,14 +1107,6 @@
       "offerCount": 1,
       "couponCount": 0,
       "dealCount": 1
-    },
-    {
-      "id": "kurlon",
-      "name": "kurlon",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/7692/medium/download_%2865%29.jpg?1725472449",
-      "offerCount": 3,
-      "couponCount": 0,
-      "dealCount": 3
     },
     {
       "id": "lavieworld",
@@ -1183,9 +1175,9 @@
     {
       "id": "lotto-sport",
       "name": "Lotto Sport",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/35231/medium/Lotto-logo-Performance.png?1761931861",
-      "offerCount": 3,
-      "couponCount": 1,
+      "logoUrl": "https://cdn0.cuelinks.com/campaigns/35231/original/Lotto-logo-Performance.png?1761912061",
+      "offerCount": 2,
+      "couponCount": 0,
       "dealCount": 2
     },
     {
@@ -1269,6 +1261,14 @@
       "dealCount": 3
     },
     {
+      "id": "miraggio",
+      "name": "Miraggio",
+      "logoUrl": "https://cdn0.cuelinks.com/campaigns/4905/original/29086-6073db2952b57083.jpg?1664273851",
+      "offerCount": 10,
+      "couponCount": 0,
+      "dealCount": 10
+    },
+    {
       "id": "moglix",
       "name": "Moglix",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/2536/original/moglix.jpeg?1758697830",
@@ -1280,8 +1280,8 @@
       "id": "muscleblaze",
       "name": "Muscleblaze",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4424/medium/logo20250811-2184298-nkjudb.jpg?1754923631",
-      "offerCount": 18,
-      "couponCount": 14,
+      "offerCount": 16,
+      "couponCount": 12,
       "dealCount": 4
     },
     {
@@ -1496,8 +1496,8 @@
       "id": "palmonas",
       "name": "Palmonas",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/11155/medium/New_Project_-_2025-04-21T130524.604.png?1745240741",
-      "offerCount": 29,
-      "couponCount": 15,
+      "offerCount": 28,
+      "couponCount": 14,
       "dealCount": 14
     },
     {
@@ -1507,6 +1507,14 @@
       "offerCount": 5,
       "couponCount": 1,
       "dealCount": 4
+    },
+    {
+      "id": "pantaloons",
+      "name": "Pantaloons",
+      "logoUrl": "https://cdn0.cuelinks.com/campaigns/3941/medium/logo20250811-2184298-1k308c9.jpg?1754923651",
+      "offerCount": 4,
+      "couponCount": 1,
+      "dealCount": 3
     },
     {
       "id": "pebblecart",
@@ -1536,9 +1544,9 @@
       "id": "perfora",
       "name": "Perfora",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/5114/medium/logo20250811-2184298-1f5d2sy.jpg?1754923743",
-      "offerCount": 25,
+      "offerCount": 24,
       "couponCount": 6,
-      "dealCount": 19
+      "dealCount": 18
     },
     {
       "id": "petalpastee",
@@ -1552,16 +1560,16 @@
       "id": "picwish",
       "name": "Picwish",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/30376/original/New_Project_-_2025-12-16T131659.688.png?1765871235",
-      "offerCount": 130,
+      "offerCount": 120,
       "couponCount": 0,
-      "dealCount": 130
+      "dealCount": 120
     },
     {
       "id": "plum-goodness",
       "name": "Plum Goodness",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4098/original/Plam.png?1593693725",
-      "offerCount": 9,
-      "couponCount": 1,
+      "offerCount": 10,
+      "couponCount": 2,
       "dealCount": 8
     },
     {
@@ -1781,14 +1789,6 @@
       "dealCount": 20
     },
     {
-      "id": "skybags",
-      "name": "Skybags",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/3712/medium/Skybags.png?1543598116",
-      "offerCount": 1,
-      "couponCount": 0,
-      "dealCount": 1
-    },
-    {
       "id": "skylum",
       "name": "skylum",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/6257/medium/download_%2879%29.jpg?1729622351",
@@ -1880,9 +1880,9 @@
       "id": "superyou",
       "name": "SuperYou",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/80640/medium/image.png?1789562365",
-      "offerCount": 2,
+      "offerCount": 3,
       "couponCount": 0,
-      "dealCount": 2
+      "dealCount": 3
     },
     {
       "id": "surveymonkey",
@@ -2016,9 +2016,9 @@
       "id": "titan-skinn",
       "name": "Titan Skinn",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4688/original/New_Project_-_2022-05-02T164627.800.png?1651490242",
-      "offerCount": 11,
+      "offerCount": 12,
       "couponCount": 0,
-      "dealCount": 11
+      "dealCount": 12
     },
     {
       "id": "traveloka",
@@ -2056,17 +2056,9 @@
       "id": "trip-com",
       "name": "Trip.com",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/3529/medium/trip.png?1520861735",
-      "offerCount": 60,
+      "offerCount": 50,
       "couponCount": 30,
-      "dealCount": 30
-    },
-    {
-      "id": "tripo",
-      "name": "Tripo",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/79324/medium/New_Project_-_2026-09-10T132046.060.png?1789046470",
-      "offerCount": 10,
-      "couponCount": 0,
-      "dealCount": 10
+      "dealCount": 20
     },
     {
       "id": "truebasics",
@@ -2128,9 +2120,9 @@
       "id": "uniqlo",
       "name": "Uniqlo",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4482/original/logo20250811-880075-1jz4qbd.jpg?1754903751",
-      "offerCount": 33,
+      "offerCount": 32,
       "couponCount": 0,
-      "dealCount": 33
+      "dealCount": 32
     },
     {
       "id": "vaaree",
@@ -2155,14 +2147,6 @@
       "offerCount": 1,
       "couponCount": 1,
       "dealCount": 0
-    },
-    {
-      "id": "verpex",
-      "name": "Verpex",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/7445/medium/images.jpeg?1722968171",
-      "offerCount": 10,
-      "couponCount": 0,
-      "dealCount": 10
     },
     {
       "id": "victoria-secret",
@@ -2192,9 +2176,9 @@
       "id": "vijay-sales",
       "name": "Vijay Sales",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4164/medium/Vijay_sales.png?1598010142",
-      "offerCount": 42,
+      "offerCount": 45,
       "couponCount": 7,
-      "dealCount": 35
+      "dealCount": 38
     },
     {
       "id": "virgio",
@@ -2245,14 +2229,6 @@
       "dealCount": 1
     },
     {
-      "id": "winzip",
-      "name": "winzip",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/7369/medium/download.png?1721936782",
-      "offerCount": 10,
-      "couponCount": 0,
-      "dealCount": 10
-    },
-    {
       "id": "wishluck",
       "name": "Wishluck",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/57662/original/Screenshot_2026-06-03_113924.png?1780468217",
@@ -2263,10 +2239,10 @@
     {
       "id": "world-of-asaya",
       "name": "World of Asaya",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/6458/original/New_Project_-_2024-04-16T124642.979.png?1713251824",
-      "offerCount": 12,
+      "logoUrl": "https://cdn0.cuelinks.com/campaigns/6458/medium/New_Project_-_2024-04-16T124642.979.png?1713271624",
+      "offerCount": 14,
       "couponCount": 0,
-      "dealCount": 12
+      "dealCount": 14
     },
     {
       "id": "world-of-warships",
