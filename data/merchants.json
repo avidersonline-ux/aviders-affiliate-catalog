@@ -1,8 +1,8 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-03T19:30:40.263Z",
-  "effectiveDate": "2026-12-04",
-  "total": 286,
+  "generatedAt": "2026-12-05T00:55:03.532Z",
+  "effectiveDate": "2026-12-05",
+  "total": 283,
   "merchants": [
     {
       "id": "acer",
@@ -200,8 +200,8 @@
       "id": "bewakoof",
       "name": "Bewakoof",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/1918/original/New_Project_%2837%29_%281%29.png?1602509750",
-      "offerCount": 25,
-      "couponCount": 11,
+      "offerCount": 27,
+      "couponCount": 13,
       "dealCount": 14
     },
     {
@@ -232,8 +232,8 @@
       "id": "big-muscles",
       "name": "Big Muscles",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/11174/medium/download.png?1747143804",
-      "offerCount": 2,
-      "couponCount": 0,
+      "offerCount": 3,
+      "couponCount": 1,
       "dealCount": 2
     },
     {
@@ -352,8 +352,8 @@
       "id": "bytepe",
       "name": "Bytepe",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/66922/medium/Screenshot_2026-07-15_171805.jpg?1784135903",
-      "offerCount": 7,
-      "couponCount": 1,
+      "offerCount": 6,
+      "couponCount": 0,
       "dealCount": 6
     },
     {
@@ -496,9 +496,9 @@
       "id": "digihaat",
       "name": "Digihaat",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/56436/medium/Screenshot_2026-04-23_155915.jpg?1776959981",
-      "offerCount": 21,
+      "offerCount": 25,
       "couponCount": 19,
-      "dealCount": 2
+      "dealCount": 6
     },
     {
       "id": "doba",
@@ -547,6 +547,14 @@
       "offerCount": 2,
       "couponCount": 0,
       "dealCount": 2
+    },
+    {
+      "id": "dyson",
+      "name": "Dyson",
+      "logoUrl": "https://cdn0.cuelinks.com/campaigns/4480/medium/logo20250902-1816682-1ktohsk.jpg?1756828711",
+      "offerCount": 2,
+      "couponCount": 1,
+      "dealCount": 1
     },
     {
       "id": "edx",
@@ -616,8 +624,8 @@
       "id": "firstcry",
       "name": "Firstcry",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/49/original/FC-Logo-big_store_tagline.png?1582718900",
-      "offerCount": 25,
-      "couponCount": 25,
+      "offerCount": 26,
+      "couponCount": 26,
       "dealCount": 0
     },
     {
@@ -800,8 +808,8 @@
       "id": "healthkart",
       "name": "HealthKart",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/847/medium/logo20250811-2184298-1hhpoyh.jpg?1754923584",
-      "offerCount": 23,
-      "couponCount": 22,
+      "offerCount": 25,
+      "couponCount": 24,
       "dealCount": 1
     },
     {
@@ -816,14 +824,6 @@
       "id": "hichkie",
       "name": "Hichkie",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/40441/original/New_Project_-_2026-02-18T155411.411.png?1771410299",
-      "offerCount": 1,
-      "couponCount": 0,
-      "dealCount": 1
-    },
-    {
-      "id": "hirafragrances",
-      "name": "Hirafragrances",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/80729/medium/New_Project_-_2026-09-29T172103.921.png?1790702516",
       "offerCount": 1,
       "couponCount": 0,
       "dealCount": 1
@@ -997,14 +997,6 @@
       "dealCount": 8
     },
     {
-      "id": "kartra",
-      "name": "Kartra",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/55761/medium/New_Project_-_2026-07-15T174619.996.png?1784137627",
-      "offerCount": 10,
-      "couponCount": 10,
-      "dealCount": 0
-    },
-    {
       "id": "kenaz-perfumes",
       "name": "Kenaz Perfumes",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/57577/medium/Screenshot_2026-05-28_101904.png?1779963766",
@@ -1035,14 +1027,6 @@
       "offerCount": 3,
       "couponCount": 0,
       "dealCount": 3
-    },
-    {
-      "id": "khet-perfumes",
-      "name": "Khet Perfumes",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/82233/medium/khet.png?1793118779",
-      "offerCount": 1,
-      "couponCount": 0,
-      "dealCount": 1
     },
     {
       "id": "kicks-crew",
@@ -1104,9 +1088,9 @@
       "id": "kt-life",
       "name": "KT Life",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/81662/medium/KT.png?1791828719",
-      "offerCount": 1,
+      "offerCount": 3,
       "couponCount": 0,
-      "dealCount": 1
+      "dealCount": 3
     },
     {
       "id": "lavieworld",
@@ -1115,14 +1099,6 @@
       "offerCount": 2,
       "couponCount": 2,
       "dealCount": 0
-    },
-    {
-      "id": "learnworlds",
-      "name": "learnworlds",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/12092/medium/download.jpeg?1753190125",
-      "offerCount": 10,
-      "couponCount": 0,
-      "dealCount": 10
     },
     {
       "id": "lets-beco",
@@ -1312,8 +1288,8 @@
       "id": "mymuse",
       "name": "Mymuse",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/5491/original/images.png?1693814580",
-      "offerCount": 22,
-      "couponCount": 8,
+      "offerCount": 23,
+      "couponCount": 9,
       "dealCount": 14
     },
     {
@@ -1403,6 +1379,14 @@
       "offerCount": 9,
       "couponCount": 3,
       "dealCount": 6
+    },
+    {
+      "id": "nykaa-fashion",
+      "name": "Nykaa Fashion",
+      "logoUrl": "https://cdn0.cuelinks.com/campaigns/3907/original/logo20250811-2184298-4zslyg.jpg?1754903847",
+      "offerCount": 27,
+      "couponCount": 24,
+      "dealCount": 3
     },
     {
       "id": "ogl-move",
@@ -1512,9 +1496,9 @@
       "id": "pantaloons",
       "name": "Pantaloons",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/3941/medium/logo20250811-2184298-1k308c9.jpg?1754923651",
-      "offerCount": 4,
-      "couponCount": 1,
-      "dealCount": 3
+      "offerCount": 10,
+      "couponCount": 4,
+      "dealCount": 6
     },
     {
       "id": "pebblecart",
@@ -1552,9 +1536,9 @@
       "id": "petalpastee",
       "name": "Petalpastee",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/80103/medium/Screenshot_2026-09-07_165628.png?1788800364",
-      "offerCount": 2,
+      "offerCount": 3,
       "couponCount": 0,
-      "dealCount": 2
+      "dealCount": 3
     },
     {
       "id": "picwish",
@@ -1720,25 +1704,17 @@
       "id": "sassafras",
       "name": "Sassafras",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/5186/medium/New_Project_-_2023-04-06T150112.801.png?1680793296",
-      "offerCount": 2,
+      "offerCount": 4,
       "couponCount": 0,
-      "dealCount": 2
-    },
-    {
-      "id": "scarletperiod",
-      "name": "Scarletperiod",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/27996/original/New_Project_-_2026-01-15T180330.565.png?1768480433",
-      "offerCount": 100,
-      "couponCount": 0,
-      "dealCount": 100
+      "dealCount": 4
     },
     {
       "id": "shapercult",
       "name": "Shapercult",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/40426/medium/Screenshot_2026-09-23_121141.png?1790165720",
-      "offerCount": 8,
+      "offerCount": 12,
       "couponCount": 0,
-      "dealCount": 8
+      "dealCount": 12
     },
     {
       "id": "shokz",
@@ -1752,8 +1728,8 @@
       "id": "shopbop",
       "name": "Shopbop",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/1207/original/shopbop.png?1386043169",
-      "offerCount": 30,
-      "couponCount": 30,
+      "offerCount": 20,
+      "couponCount": 20,
       "dealCount": 0
     },
     {
@@ -1808,8 +1784,8 @@
       "id": "sleepycat",
       "name": "Sleepycat",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4225/medium/logo20250811-880075-l3wr8n.jpg?1754923846",
-      "offerCount": 10,
-      "couponCount": 2,
+      "offerCount": 11,
+      "couponCount": 3,
       "dealCount": 8
     },
     {
@@ -2120,8 +2096,8 @@
       "id": "uniqlo",
       "name": "Uniqlo",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4482/original/logo20250811-880075-1jz4qbd.jpg?1754903751",
-      "offerCount": 32,
-      "couponCount": 0,
+      "offerCount": 33,
+      "couponCount": 1,
       "dealCount": 32
     },
     {
@@ -2216,8 +2192,8 @@
       "id": "wellbeing-nutrition",
       "name": "Wellbeing Nutrition",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4469/medium/New_Project_-_2021-07-19T113839.854_%281%29.png?1626694815",
-      "offerCount": 41,
-      "couponCount": 5,
+      "offerCount": 42,
+      "couponCount": 6,
       "dealCount": 36
     },
     {
