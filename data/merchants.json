@@ -1,8 +1,8 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-05T00:55:03.532Z",
-  "effectiveDate": "2026-12-05",
-  "total": 283,
+  "generatedAt": "2026-12-06T00:01:01.676Z",
+  "effectiveDate": "2026-12-06",
+  "total": 278,
   "merchants": [
     {
       "id": "acer",
@@ -149,14 +149,6 @@
       "dealCount": 11
     },
     {
-      "id": "baidyanath",
-      "name": "Baidyanath",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/12022/medium/download.jpeg?1751480554",
-      "offerCount": 1,
-      "couponCount": 0,
-      "dealCount": 1
-    },
-    {
       "id": "banggood-india",
       "name": "Banggood India",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/3860/medium/logo20250811-880075-1d5zkeo.jpg?1754923226",
@@ -208,17 +200,17 @@
       "id": "beyoung",
       "name": "Beyoung",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/5177/medium/logo20250811-2181357-zjhcsy.jpg?1754923439",
-      "offerCount": 3,
-      "couponCount": 3,
+      "offerCount": 1,
+      "couponCount": 1,
       "dealCount": 0
     },
     {
       "id": "biba",
       "name": "Biba",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/2172/medium/logo20250811-2184298-s4ecop.jpg?1754923730",
-      "offerCount": 6,
-      "couponCount": 1,
-      "dealCount": 5
+      "offerCount": 9,
+      "couponCount": 0,
+      "dealCount": 9
     },
     {
       "id": "big-muscle",
@@ -304,16 +296,16 @@
       "id": "boat",
       "name": "Boat",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4232/original/New_Project_%2851%29_%281%29.png?1603884221",
-      "offerCount": 14,
-      "couponCount": 10,
+      "offerCount": 13,
+      "couponCount": 9,
       "dealCount": 4
     },
     {
       "id": "boldfit",
       "name": "Boldfit",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/76498/medium/Screenshot_2026-08-02_212110.png?1785705840",
-      "offerCount": 4,
-      "couponCount": 1,
+      "offerCount": 3,
+      "couponCount": 0,
       "dealCount": 3
     },
     {
@@ -352,9 +344,9 @@
       "id": "bytepe",
       "name": "Bytepe",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/66922/medium/Screenshot_2026-07-15_171805.jpg?1784135903",
-      "offerCount": 6,
+      "offerCount": 5,
       "couponCount": 0,
-      "dealCount": 6
+      "dealCount": 5
     },
     {
       "id": "campus-shoes",
@@ -624,8 +616,8 @@
       "id": "firstcry",
       "name": "Firstcry",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/49/original/FC-Logo-big_store_tagline.png?1582718900",
-      "offerCount": 26,
-      "couponCount": 26,
+      "offerCount": 25,
+      "couponCount": 25,
       "dealCount": 0
     },
     {
@@ -784,9 +776,9 @@
       "id": "hamara-mall",
       "name": "Hamara Mall",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/57751/medium/Logo_For_Hamara_Mall.png?1781184362",
-      "offerCount": 6,
+      "offerCount": 5,
       "couponCount": 3,
-      "dealCount": 3
+      "dealCount": 2
     },
     {
       "id": "hammer",
@@ -807,9 +799,9 @@
     {
       "id": "healthkart",
       "name": "HealthKart",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/847/medium/logo20250811-2184298-1hhpoyh.jpg?1754923584",
-      "offerCount": 25,
-      "couponCount": 24,
+      "logoUrl": "https://cdn0.cuelinks.com/campaigns/847/original/logo20250811-2184298-1hhpoyh.jpg?1754903784",
+      "offerCount": 19,
+      "couponCount": 18,
       "dealCount": 1
     },
     {
@@ -1032,9 +1024,9 @@
       "id": "kicks-crew",
       "name": "Kicks Crew",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4555/medium/New_Project_-_2021-10-21T164712.407_%281%29.png?1634834916",
-      "offerCount": 40,
+      "offerCount": 30,
       "couponCount": 0,
-      "dealCount": 40
+      "dealCount": 30
     },
     {
       "id": "kickscrew",
@@ -1056,9 +1048,9 @@
       "id": "klook",
       "name": "Klook",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/3553/medium/New_Project_-_2025-05-29T172428.907.png?1748539486",
-      "offerCount": 600,
-      "couponCount": 380,
-      "dealCount": 220
+      "offerCount": 570,
+      "couponCount": 370,
+      "dealCount": 200
     },
     {
       "id": "kospet-smartwatch",
@@ -1080,8 +1072,8 @@
       "id": "krisp-ai",
       "name": "Krisp AI",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/35698/medium/data.?1776683139",
-      "offerCount": 4,
-      "couponCount": 1,
+      "offerCount": 3,
+      "couponCount": 0,
       "dealCount": 3
     },
     {
@@ -1128,8 +1120,8 @@
       "id": "libas",
       "name": "Libas",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4613/medium/logo20250811-2181357-1v0dscf.jpg?1754923613",
-      "offerCount": 8,
-      "couponCount": 1,
+      "offerCount": 7,
+      "couponCount": 0,
       "dealCount": 7
     },
     {
@@ -1160,9 +1152,9 @@
       "id": "luvlap",
       "name": "Luvlap",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/56288/original/channels4_profile.jpg?1776774659",
-      "offerCount": 4,
+      "offerCount": 6,
       "couponCount": 1,
-      "dealCount": 3
+      "dealCount": 5
     },
     {
       "id": "magzter",
@@ -1280,9 +1272,9 @@
       "id": "mycosiq",
       "name": "Mycosiq",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/20849/medium/Screenshot_2026-06-18_104707.png?1781779638",
-      "offerCount": 4,
+      "offerCount": 3,
       "couponCount": 0,
-      "dealCount": 4
+      "dealCount": 3
     },
     {
       "id": "mymuse",
@@ -1384,8 +1376,8 @@
       "id": "nykaa-fashion",
       "name": "Nykaa Fashion",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/3907/original/logo20250811-2184298-4zslyg.jpg?1754903847",
-      "offerCount": 27,
-      "couponCount": 24,
+      "offerCount": 26,
+      "couponCount": 23,
       "dealCount": 3
     },
     {
@@ -1448,9 +1440,9 @@
       "id": "oppo-india",
       "name": "Oppo India",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4386/medium/New_Project_%2812%29_%281%29.png?1620826016",
-      "offerCount": 5,
+      "offerCount": 4,
       "couponCount": 0,
-      "dealCount": 5
+      "dealCount": 4
     },
     {
       "id": "organic-mandya",
@@ -1527,10 +1519,10 @@
     {
       "id": "perfora",
       "name": "Perfora",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/5114/medium/logo20250811-2184298-1f5d2sy.jpg?1754923743",
-      "offerCount": 24,
+      "logoUrl": "https://cdn0.cuelinks.com/campaigns/5114/original/logo20250811-2184298-1f5d2sy.jpg?1754903943",
+      "offerCount": 23,
       "couponCount": 6,
-      "dealCount": 18
+      "dealCount": 17
     },
     {
       "id": "petalpastee",
@@ -1741,14 +1733,6 @@
       "dealCount": 0
     },
     {
-      "id": "similarweb",
-      "name": "Similarweb",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/17915/medium/png.?1769614529",
-      "offerCount": 10,
-      "couponCount": 10,
-      "dealCount": 0
-    },
-    {
       "id": "sirona",
       "name": "Sirona",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4604/original/New_Project_-_2021-12-14T160625.079.png?1639478327",
@@ -1920,9 +1904,9 @@
       "id": "the-formal-club",
       "name": "The Formal Club",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/42218/medium/New_Project_-_2026-03-12T122839.535.png?1773318542",
-      "offerCount": 5,
+      "offerCount": 6,
       "couponCount": 0,
-      "dealCount": 5
+      "dealCount": 6
     },
     {
       "id": "the-house-of-rare",
@@ -2064,8 +2048,8 @@
       "id": "tyresnmore",
       "name": "Tyresnmore",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/37554/original/New_Project_-_2025-12-26T133138.808.png?1766736143",
-      "offerCount": 18,
-      "couponCount": 18,
+      "offerCount": 16,
+      "couponCount": 16,
       "dealCount": 0
     },
     {
@@ -2080,9 +2064,9 @@
       "id": "ultahost",
       "name": "Ultahost",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/6396/original/Screenshot_2024-04-10_at_8.39.32_PM.png?1712761831",
-      "offerCount": 90,
+      "offerCount": 80,
       "couponCount": 0,
-      "dealCount": 90
+      "dealCount": 80
     },
     {
       "id": "unipin",
@@ -2115,14 +2099,6 @@
       "offerCount": 12,
       "couponCount": 0,
       "dealCount": 12
-    },
-    {
-      "id": "vero-moda",
-      "name": "Vero Moda",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/3649/medium/veromoda.png?1530186178",
-      "offerCount": 1,
-      "couponCount": 1,
-      "dealCount": 0
     },
     {
       "id": "victoria-secret",
@@ -2163,14 +2139,6 @@
       "offerCount": 2,
       "couponCount": 0,
       "dealCount": 2
-    },
-    {
-      "id": "vollyc",
-      "name": "Vollyc",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/40287/medium/New_Project_-_2026-02-25T130418.037.png?1772024692",
-      "offerCount": 10,
-      "couponCount": 10,
-      "dealCount": 0
     },
     {
       "id": "voyage-eyewear",
@@ -2232,17 +2200,9 @@
       "id": "zandu-care",
       "name": "Zandu Care",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4199/medium/Zandu.jpeg?1601914580",
-      "offerCount": 5,
+      "offerCount": 6,
       "couponCount": 2,
-      "dealCount": 3
-    },
-    {
-      "id": "zappos",
-      "name": "Zappos",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/2675/medium/download_%2830%29.png?1472491007",
-      "offerCount": 1,
-      "couponCount": 0,
-      "dealCount": 1
+      "dealCount": 4
     },
     {
       "id": "zen-hotels",

@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-05T00:55:03.532Z",
-  "effectiveDate": "2026-12-05",
+  "generatedAt": "2026-12-06T00:01:01.676Z",
+  "effectiveDate": "2026-12-06",
   "source": "source/offers.csv + Cuelinks /offers",
   "sourceRows": 1982,
   "partners": {
@@ -14,8 +14,8 @@
     "accessStatus": "open",
     "campaignsReturned": 1525,
     "campaignsReportedTotal": 1525,
-    "liveOffersReturned": 1051,
-    "liveOffersReportedTotal": 1051
+    "liveOffersReturned": 1026,
+    "liveOffersReportedTotal": 1026
   },
   "validation": {
     "csvCuelinksWithoutCampaignId": 0,
@@ -25,16 +25,16 @@
     "csvNonCuelinksRejectedByDateOrStatus": 0,
     "apiOffersWithoutCampaign": 0,
     "apiOffersWithoutCountry": 0,
-    "apiOffersRejectedByDate": 18,
+    "apiOffersRejectedByDate": 17,
     "csvOffersPublished": 2139,
-    "apiOffersPublished": 2389,
-    "expandedOffersBeforeDedupe": 4528,
-    "activeOffersAfterDedupe": 4526
+    "apiOffersPublished": 2302,
+    "expandedOffersBeforeDedupe": 4441,
+    "activeOffersAfterDedupe": 4439
   },
-  "activeOffers": 4526,
-  "coupons": 1174,
-  "deals": 3352,
-  "merchants": 283,
+  "activeOffers": 4439,
+  "coupons": 1126,
+  "deals": 3313,
+  "merchants": 278,
   "categories": 20,
   "countries": 10,
   "allowedCountries": [
@@ -55,90 +55,90 @@
       "iso": "CA",
       "name": "Canada",
       "slug": "canada",
-      "offerCount": 320,
-      "couponCount": 68,
-      "dealCount": 252
+      "offerCount": 313,
+      "couponCount": 65,
+      "dealCount": 248
     },
     {
       "id": "75",
       "iso": "FR",
       "name": "France",
       "slug": "france",
-      "offerCount": 306,
-      "couponCount": 68,
-      "dealCount": 238
+      "offerCount": 299,
+      "couponCount": 65,
+      "dealCount": 234
     },
     {
       "id": "57",
       "iso": "DE",
       "name": "Germany",
       "slug": "germany",
-      "offerCount": 307,
-      "couponCount": 67,
-      "dealCount": 240
+      "offerCount": 300,
+      "couponCount": 64,
+      "dealCount": 236
     },
     {
       "id": "252",
       "iso": "IN",
       "name": "India",
       "slug": "india",
-      "offerCount": 1780,
-      "couponCount": 568,
-      "dealCount": 1212
+      "offerCount": 1758,
+      "couponCount": 548,
+      "dealCount": 1210
     },
     {
       "id": "110",
       "iso": "IT",
       "name": "Italy",
       "slug": "italy",
-      "offerCount": 275,
-      "couponCount": 64,
-      "dealCount": 211
+      "offerCount": 268,
+      "couponCount": 61,
+      "dealCount": 207
     },
     {
       "id": "180",
       "iso": "PL",
       "name": "Poland",
       "slug": "poland",
-      "offerCount": 261,
-      "couponCount": 62,
-      "dealCount": 199
+      "offerCount": 254,
+      "couponCount": 59,
+      "dealCount": 195
     },
     {
       "id": "68",
       "iso": "ES",
       "name": "Spain",
       "slug": "spain",
-      "offerCount": 281,
-      "couponCount": 68,
-      "dealCount": 213
+      "offerCount": 274,
+      "couponCount": 65,
+      "dealCount": 209
     },
     {
       "id": "198",
       "iso": "SE",
       "name": "Sweden",
       "slug": "sweden",
-      "offerCount": 261,
-      "couponCount": 62,
-      "dealCount": 199
+      "offerCount": 254,
+      "couponCount": 59,
+      "dealCount": 195
     },
     {
       "id": "77",
       "iso": "GB",
       "name": "United Kingdom",
       "slug": "united-kingdom",
-      "offerCount": 347,
-      "couponCount": 68,
-      "dealCount": 279
+      "offerCount": 340,
+      "couponCount": 65,
+      "dealCount": 275
     },
     {
       "id": "233",
       "iso": "US",
       "name": "United States",
       "slug": "united-states",
-      "offerCount": 388,
-      "couponCount": 79,
-      "dealCount": 309
+      "offerCount": 379,
+      "couponCount": 75,
+      "dealCount": 304
     }
   ],
   "files": {

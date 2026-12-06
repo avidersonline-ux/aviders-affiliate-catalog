@@ -1,20 +1,20 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-05T00:55:03.532Z",
-  "effectiveDate": "2026-12-05",
+  "generatedAt": "2026-12-06T00:01:01.676Z",
+  "effectiveDate": "2026-12-06",
   "kind": "deals",
-  "total": 3352,
+  "total": 3313,
   "coupons": 0,
-  "deals": 3352,
+  "deals": 3313,
   "countries": [
     {
       "iso": "CA",
       "id": "38",
       "name": "Canada",
       "slug": "canada",
-      "offerCount": 252,
+      "offerCount": 248,
       "couponCount": 0,
-      "dealCount": 252,
+      "dealCount": 248,
       "chunks": [
         "data/catalog/deals/ca/ca-001.json"
       ]
@@ -24,9 +24,9 @@
       "id": "75",
       "name": "France",
       "slug": "france",
-      "offerCount": 238,
+      "offerCount": 234,
       "couponCount": 0,
-      "dealCount": 238,
+      "dealCount": 234,
       "chunks": [
         "data/catalog/deals/fr/fr-001.json"
       ]
@@ -36,9 +36,9 @@
       "id": "57",
       "name": "Germany",
       "slug": "germany",
-      "offerCount": 240,
+      "offerCount": 236,
       "couponCount": 0,
-      "dealCount": 240,
+      "dealCount": 236,
       "chunks": [
         "data/catalog/deals/de/de-001.json"
       ]
@@ -48,9 +48,9 @@
       "id": "252",
       "name": "India",
       "slug": "india",
-      "offerCount": 1212,
+      "offerCount": 1210,
       "couponCount": 0,
-      "dealCount": 1212,
+      "dealCount": 1210,
       "chunks": [
         "data/catalog/deals/in/in-001.json"
       ]
@@ -60,9 +60,9 @@
       "id": "110",
       "name": "Italy",
       "slug": "italy",
-      "offerCount": 211,
+      "offerCount": 207,
       "couponCount": 0,
-      "dealCount": 211,
+      "dealCount": 207,
       "chunks": [
         "data/catalog/deals/it/it-001.json"
       ]
@@ -72,9 +72,9 @@
       "id": "180",
       "name": "Poland",
       "slug": "poland",
-      "offerCount": 199,
+      "offerCount": 195,
       "couponCount": 0,
-      "dealCount": 199,
+      "dealCount": 195,
       "chunks": [
         "data/catalog/deals/pl/pl-001.json"
       ]
@@ -84,9 +84,9 @@
       "id": "68",
       "name": "Spain",
       "slug": "spain",
-      "offerCount": 213,
+      "offerCount": 209,
       "couponCount": 0,
-      "dealCount": 213,
+      "dealCount": 209,
       "chunks": [
         "data/catalog/deals/es/es-001.json"
       ]
@@ -96,9 +96,9 @@
       "id": "198",
       "name": "Sweden",
       "slug": "sweden",
-      "offerCount": 199,
+      "offerCount": 195,
       "couponCount": 0,
-      "dealCount": 199,
+      "dealCount": 195,
       "chunks": [
         "data/catalog/deals/se/se-001.json"
       ]
@@ -108,9 +108,9 @@
       "id": "77",
       "name": "United Kingdom",
       "slug": "united-kingdom",
-      "offerCount": 279,
+      "offerCount": 275,
       "couponCount": 0,
-      "dealCount": 279,
+      "dealCount": 275,
       "chunks": [
         "data/catalog/deals/gb/gb-001.json"
       ]
@@ -120,9 +120,9 @@
       "id": "233",
       "name": "United States",
       "slug": "united-states",
-      "offerCount": 309,
+      "offerCount": 304,
       "couponCount": 0,
-      "dealCount": 309,
+      "dealCount": 304,
       "chunks": [
         "data/catalog/deals/us/us-001.json"
       ]
