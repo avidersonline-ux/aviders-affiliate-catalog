@@ -1,11 +1,11 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-06T00:01:01.676Z",
-  "effectiveDate": "2026-12-06",
+  "generatedAt": "2026-12-07T00:11:05.782Z",
+  "effectiveDate": "2026-12-07",
   "kind": "offers",
   "total": 4439,
-  "coupons": 1126,
-  "deals": 3313,
+  "coupons": 1124,
+  "deals": 3315,
   "countries": [
     {
       "iso": "CA",
@@ -48,9 +48,9 @@
       "id": "252",
       "name": "India",
       "slug": "india",
-      "offerCount": 1758,
-      "couponCount": 548,
-      "dealCount": 1210,
+      "offerCount": 1759,
+      "couponCount": 547,
+      "dealCount": 1212,
       "chunks": [
         "data/catalog/offers/in/in-001.json"
       ]
@@ -120,8 +120,8 @@
       "id": "233",
       "name": "United States",
       "slug": "united-states",
-      "offerCount": 379,
-      "couponCount": 75,
+      "offerCount": 378,
+      "couponCount": 74,
       "dealCount": 304,
       "chunks": [
         "data/catalog/offers/us/us-001.json"

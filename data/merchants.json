@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-06T00:01:01.676Z",
-  "effectiveDate": "2026-12-06",
+  "generatedAt": "2026-12-07T00:11:05.782Z",
+  "effectiveDate": "2026-12-07",
   "total": 278,
   "merchants": [
     {
@@ -376,9 +376,9 @@
       "id": "cashify",
       "name": "Cashify",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/3433/medium/Cashify.png?1511896634",
-      "offerCount": 5,
+      "offerCount": 7,
       "couponCount": 0,
-      "dealCount": 5
+      "dealCount": 7
     },
     {
       "id": "castmagic",
@@ -800,8 +800,8 @@
       "id": "healthkart",
       "name": "HealthKart",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/847/original/logo20250811-2184298-1hhpoyh.jpg?1754903784",
-      "offerCount": 19,
-      "couponCount": 18,
+      "offerCount": 18,
+      "couponCount": 17,
       "dealCount": 1
     },
     {
@@ -1567,9 +1567,9 @@
     {
       "id": "quillbot",
       "name": "Quillbot",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/7008/medium/download_%282%29.jpeg?1719312468",
-      "offerCount": 2,
-      "couponCount": 1,
+      "logoUrl": "https://cdn0.cuelinks.com/campaigns/7008/original/download_%282%29.jpeg?1719292668",
+      "offerCount": 1,
+      "couponCount": 0,
       "dealCount": 1
     },
     {

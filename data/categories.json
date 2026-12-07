@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-06T00:01:01.676Z",
-  "effectiveDate": "2026-12-06",
+  "generatedAt": "2026-12-07T00:11:05.782Z",
+  "effectiveDate": "2026-12-07",
   "total": 20,
   "categories": [
     {
@@ -91,8 +91,8 @@
     {
       "id": "health-and-beauty",
       "name": "Health & Beauty",
-      "offerCount": 664,
-      "couponCount": 171,
+      "offerCount": 663,
+      "couponCount": 170,
       "dealCount": 493
     },
     {
@@ -105,9 +105,9 @@
     {
       "id": "mobiles",
       "name": "Mobiles",
-      "offerCount": 14,
+      "offerCount": 15,
       "couponCount": 0,
-      "dealCount": 14
+      "dealCount": 15
     },
     {
       "id": "others",
@@ -126,8 +126,8 @@
     {
       "id": "software",
       "name": "Software",
-      "offerCount": 517,
-      "couponCount": 45,
+      "offerCount": 516,
+      "couponCount": 44,
       "dealCount": 472
     },
     {
@@ -140,9 +140,9 @@
     {
       "id": "travel",
       "name": "Travel",
-      "offerCount": 1090,
+      "offerCount": 1091,
       "couponCount": 538,
-      "dealCount": 552
+      "dealCount": 553
     }
   ]
 }
