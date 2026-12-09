@@ -1,8 +1,8 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-08T06:05:46.249Z",
-  "effectiveDate": "2026-12-08",
-  "total": 277,
+  "generatedAt": "2026-12-09T03:43:27.184Z",
+  "effectiveDate": "2026-12-09",
+  "total": 276,
   "merchants": [
     {
       "id": "acer",
@@ -173,14 +173,6 @@
       "dealCount": 1
     },
     {
-      "id": "beastlife",
-      "name": "Beastlife",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/7892/medium/download.png?1729092583",
-      "offerCount": 1,
-      "couponCount": 1,
-      "dealCount": 0
-    },
-    {
       "id": "bella-vita",
       "name": "Bella Vita",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4384/medium/logo20250811-2181357-1hbg73p.jpg?1754923433",
@@ -344,8 +336,8 @@
       "id": "bytepe",
       "name": "Bytepe",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/66922/medium/Screenshot_2026-07-15_171805.jpg?1784135903",
-      "offerCount": 5,
-      "couponCount": 0,
+      "offerCount": 6,
+      "couponCount": 1,
       "dealCount": 5
     },
     {
@@ -488,9 +480,9 @@
       "id": "digihaat",
       "name": "Digihaat",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/56436/medium/Screenshot_2026-04-23_155915.jpg?1776959981",
-      "offerCount": 30,
+      "offerCount": 29,
       "couponCount": 19,
-      "dealCount": 11
+      "dealCount": 10
     },
     {
       "id": "doba",
@@ -800,8 +792,8 @@
       "id": "healthkart",
       "name": "HealthKart",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/847/original/logo20250811-2184298-1hhpoyh.jpg?1754903784",
-      "offerCount": 18,
-      "couponCount": 17,
+      "offerCount": 17,
+      "couponCount": 16,
       "dealCount": 1
     },
     {
@@ -1048,8 +1040,8 @@
       "id": "klook",
       "name": "Klook",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/3553/medium/New_Project_-_2025-05-29T172428.907.png?1748539486",
-      "offerCount": 590,
-      "couponCount": 390,
+      "offerCount": 600,
+      "couponCount": 400,
       "dealCount": 200
     },
     {
@@ -1075,6 +1067,14 @@
       "offerCount": 3,
       "couponCount": 0,
       "dealCount": 3
+    },
+    {
+      "id": "krvvy",
+      "name": "Krvvy",
+      "logoUrl": "https://cdn0.cuelinks.com/campaigns/85567/medium/Screenshot_2026-12-07_153912.png?1796658096",
+      "offerCount": 1,
+      "couponCount": 0,
+      "dealCount": 1
     },
     {
       "id": "kt-life",
@@ -1256,9 +1256,9 @@
       "id": "muscleblaze",
       "name": "Muscleblaze",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4424/medium/logo20250811-2184298-nkjudb.jpg?1754923631",
-      "offerCount": 15,
-      "couponCount": 11,
-      "dealCount": 4
+      "offerCount": 13,
+      "couponCount": 10,
+      "dealCount": 3
     },
     {
       "id": "muscletech",
@@ -1512,9 +1512,9 @@
       "id": "pebblecart",
       "name": "Pebblecart",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/9507/medium/download_-_2024-12-11T180425.685.png?1733940492",
-      "offerCount": 2,
+      "offerCount": 3,
       "couponCount": 0,
-      "dealCount": 2
+      "dealCount": 3
     },
     {
       "id": "pepe-jeans",
@@ -1560,9 +1560,9 @@
       "id": "plum-goodness",
       "name": "Plum Goodness",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4098/original/Plam.png?1593693725",
-      "offerCount": 10,
+      "offerCount": 11,
       "couponCount": 2,
-      "dealCount": 8
+      "dealCount": 9
     },
     {
       "id": "powersutra",
@@ -2021,14 +2021,6 @@
       "dealCount": 0
     },
     {
-      "id": "truemeds",
-      "name": "Truemeds",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/5051/medium/Truemeds-Storelogo.jpg?1672421970",
-      "offerCount": 1,
-      "couponCount": 1,
-      "dealCount": 0
-    },
-    {
       "id": "trunativ",
       "name": "Trunativ",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/63622/original/Screenshot_2026-07-14_182844.jpg?1784033955",
@@ -2056,8 +2048,8 @@
       "id": "ultahost",
       "name": "Ultahost",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/6396/original/Screenshot_2024-04-10_at_8.39.32_PM.png?1712761831",
-      "offerCount": 80,
-      "couponCount": 0,
+      "offerCount": 90,
+      "couponCount": 10,
       "dealCount": 80
     },
     {
@@ -2152,9 +2144,9 @@
       "id": "wellbeing-nutrition",
       "name": "Wellbeing Nutrition",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4469/original/New_Project_-_2021-07-19T113839.854_%281%29.png?1626675015",
-      "offerCount": 41,
-      "couponCount": 5,
-      "dealCount": 36
+      "offerCount": 43,
+      "couponCount": 6,
+      "dealCount": 37
     },
     {
       "id": "wild-stone",
