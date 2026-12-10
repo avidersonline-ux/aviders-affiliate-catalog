@@ -1,8 +1,8 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-09T03:43:27.184Z",
-  "effectiveDate": "2026-12-09",
-  "total": 276,
+  "generatedAt": "2026-12-10T07:36:36.680Z",
+  "effectiveDate": "2026-12-10",
+  "total": 274,
   "merchants": [
     {
       "id": "acer",
@@ -149,14 +149,6 @@
       "dealCount": 11
     },
     {
-      "id": "banggood-india",
-      "name": "Banggood India",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/3860/medium/logo20250811-880075-1d5zkeo.jpg?1754923226",
-      "offerCount": 2,
-      "couponCount": 0,
-      "dealCount": 2
-    },
-    {
       "id": "bath-and-body-works",
       "name": "Bath and Body Works",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/5205/original/logo20250902-1816682-2xwzn3.jpg?1756809335",
@@ -192,8 +184,8 @@
       "id": "beyoung",
       "name": "Beyoung",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/5177/medium/logo20250811-2181357-zjhcsy.jpg?1754923439",
-      "offerCount": 1,
-      "couponCount": 1,
+      "offerCount": 2,
+      "couponCount": 2,
       "dealCount": 0
     },
     {
@@ -216,8 +208,8 @@
       "id": "big-muscles",
       "name": "Big Muscles",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/11174/medium/download.png?1747143804",
-      "offerCount": 3,
-      "couponCount": 1,
+      "offerCount": 2,
+      "couponCount": 0,
       "dealCount": 2
     },
     {
@@ -424,9 +416,9 @@
       "id": "corel",
       "name": "corel",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/36423/medium/images_%281%29.jpeg?1764766403",
-      "offerCount": 20,
+      "offerCount": 30,
       "couponCount": 0,
-      "dealCount": 20
+      "dealCount": 30
     },
     {
       "id": "coursera",
@@ -480,9 +472,9 @@
       "id": "digihaat",
       "name": "Digihaat",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/56436/medium/Screenshot_2026-04-23_155915.jpg?1776959981",
-      "offerCount": 29,
+      "offerCount": 27,
       "couponCount": 19,
-      "dealCount": 10
+      "dealCount": 8
     },
     {
       "id": "doba",
@@ -853,6 +845,14 @@
       "dealCount": 5
     },
     {
+      "id": "imyfone",
+      "name": "iMyFone",
+      "logoUrl": "https://cdn0.cuelinks.com/campaigns/4830/medium/iMyFone_logo_en_header.png?1700838001",
+      "offerCount": 10,
+      "couponCount": 10,
+      "dealCount": 0
+    },
+    {
       "id": "indian-gifts-portal",
       "name": "Indian Gifts Portal",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/1850/original/New_Project_-_2024-04-08T181136.528.png?1712580112",
@@ -883,14 +883,6 @@
       "offerCount": 1,
       "couponCount": 1,
       "dealCount": 0
-    },
-    {
-      "id": "instax-fujifilm",
-      "name": "Instax Fujifilm",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/11191/original/New_Project_-_2025-05-28T172950.517.png?1748433605",
-      "offerCount": 3,
-      "couponCount": 0,
-      "dealCount": 3
     },
     {
       "id": "iproyal",
@@ -960,9 +952,9 @@
       "id": "jockey",
       "name": "Jockey",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/2397/medium/image_%287%29_%281%29.png?1785941233",
-      "offerCount": 40,
+      "offerCount": 41,
       "couponCount": 2,
-      "dealCount": 38
+      "dealCount": 39
     },
     {
       "id": "junglescout",
@@ -1000,8 +992,8 @@
       "id": "khadi-natural",
       "name": "khadi Natural",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/36458/medium/New_Project_-_2025-12-02T185508.098.png?1764701723",
-      "offerCount": 7,
-      "couponCount": 5,
+      "offerCount": 8,
+      "couponCount": 6,
       "dealCount": 2
     },
     {
@@ -1592,8 +1584,8 @@
       "id": "r-for-rabbit",
       "name": "R for Rabbit",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4726/medium/logo20250811-880075-5fgge5.jpg?1754923835",
-      "offerCount": 5,
-      "couponCount": 5,
+      "offerCount": 6,
+      "couponCount": 6,
       "dealCount": 0
     },
     {
@@ -1893,14 +1885,6 @@
       "dealCount": 50
     },
     {
-      "id": "temptation-experience",
-      "name": "Temptation Experience",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/7883/medium/New_Project_-_2024-10-14T102634.614.png?1728901614",
-      "offerCount": 1,
-      "couponCount": 0,
-      "dealCount": 1
-    },
-    {
       "id": "the-formal-club",
       "name": "The Formal Club",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/42218/medium/New_Project_-_2026-03-12T122839.535.png?1773318542",
@@ -2104,9 +2088,9 @@
       "id": "vietnamairlines",
       "name": "Vietnamairlines",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/26149/original/Screenshot_2026-09-18_110430.png?1789709690",
-      "offerCount": 80,
-      "couponCount": 30,
-      "dealCount": 50
+      "offerCount": 100,
+      "couponCount": 40,
+      "dealCount": 60
     },
     {
       "id": "vijay-sales",
@@ -2144,9 +2128,9 @@
       "id": "wellbeing-nutrition",
       "name": "Wellbeing Nutrition",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4469/original/New_Project_-_2021-07-19T113839.854_%281%29.png?1626675015",
-      "offerCount": 43,
-      "couponCount": 6,
-      "dealCount": 37
+      "offerCount": 36,
+      "couponCount": 5,
+      "dealCount": 31
     },
     {
       "id": "wild-stone",

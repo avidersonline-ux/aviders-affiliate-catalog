@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-09T03:43:27.184Z",
-  "effectiveDate": "2026-12-09",
+  "generatedAt": "2026-12-10T07:36:36.680Z",
+  "effectiveDate": "2026-12-10",
   "source": "source/offers.csv + Cuelinks /offers",
   "sourceRows": 1982,
   "partners": {
@@ -14,27 +14,27 @@
     "accessStatus": "open",
     "campaignsReturned": 1523,
     "campaignsReportedTotal": 1523,
-    "liveOffersReturned": 1034,
-    "liveOffersReportedTotal": 1034
+    "liveOffersReturned": 1026,
+    "liveOffersReportedTotal": 1026
   },
   "validation": {
     "csvCuelinksWithoutCampaignId": 0,
-    "csvCuelinksInactiveCampaign": 1065,
+    "csvCuelinksInactiveCampaign": 1067,
     "csvCuelinksWithoutCountry": 0,
     "csvCuelinksRejectedByDateOrStatus": 48,
     "csvNonCuelinksRejectedByDateOrStatus": 0,
     "apiOffersWithoutCampaign": 0,
     "apiOffersWithoutCountry": 0,
-    "apiOffersRejectedByDate": 17,
-    "csvOffersPublished": 2160,
-    "apiOffersPublished": 2346,
-    "expandedOffersBeforeDedupe": 4506,
-    "activeOffersAfterDedupe": 4504
+    "apiOffersRejectedByDate": 15,
+    "csvOffersPublished": 2158,
+    "apiOffersPublished": 2376,
+    "expandedOffersBeforeDedupe": 4534,
+    "activeOffersAfterDedupe": 4532
   },
-  "activeOffers": 4504,
-  "coupons": 1157,
-  "deals": 3347,
-  "merchants": 276,
+  "activeOffers": 4532,
+  "coupons": 1178,
+  "deals": 3354,
+  "merchants": 274,
   "categories": 20,
   "countries": 10,
   "allowedCountries": [
@@ -55,90 +55,90 @@
       "iso": "CA",
       "name": "Canada",
       "slug": "canada",
-      "offerCount": 319,
-      "couponCount": 69,
-      "dealCount": 250
+      "offerCount": 323,
+      "couponCount": 71,
+      "dealCount": 252
     },
     {
       "id": "75",
       "iso": "FR",
       "name": "France",
       "slug": "france",
-      "offerCount": 305,
-      "couponCount": 69,
-      "dealCount": 236
+      "offerCount": 309,
+      "couponCount": 71,
+      "dealCount": 238
     },
     {
       "id": "57",
       "iso": "DE",
       "name": "Germany",
       "slug": "germany",
-      "offerCount": 306,
-      "couponCount": 68,
-      "dealCount": 238
+      "offerCount": 310,
+      "couponCount": 70,
+      "dealCount": 240
     },
     {
       "id": "252",
       "iso": "IN",
       "name": "India",
       "slug": "india",
-      "offerCount": 1770,
-      "couponCount": 544,
-      "dealCount": 1226
+      "offerCount": 1763,
+      "couponCount": 547,
+      "dealCount": 1216
     },
     {
       "id": "110",
       "iso": "IT",
       "name": "Italy",
       "slug": "italy",
-      "offerCount": 274,
-      "couponCount": 65,
-      "dealCount": 209
+      "offerCount": 278,
+      "couponCount": 67,
+      "dealCount": 211
     },
     {
       "id": "180",
       "iso": "PL",
       "name": "Poland",
       "slug": "poland",
-      "offerCount": 260,
-      "couponCount": 63,
-      "dealCount": 197
+      "offerCount": 264,
+      "couponCount": 65,
+      "dealCount": 199
     },
     {
       "id": "68",
       "iso": "ES",
       "name": "Spain",
       "slug": "spain",
-      "offerCount": 280,
-      "couponCount": 69,
-      "dealCount": 211
+      "offerCount": 284,
+      "couponCount": 71,
+      "dealCount": 213
     },
     {
       "id": "198",
       "iso": "SE",
       "name": "Sweden",
       "slug": "sweden",
-      "offerCount": 260,
-      "couponCount": 63,
-      "dealCount": 197
+      "offerCount": 264,
+      "couponCount": 65,
+      "dealCount": 199
     },
     {
       "id": "77",
       "iso": "GB",
       "name": "United Kingdom",
       "slug": "united-kingdom",
-      "offerCount": 346,
-      "couponCount": 69,
-      "dealCount": 277
+      "offerCount": 350,
+      "couponCount": 71,
+      "dealCount": 279
     },
     {
       "id": "233",
       "iso": "US",
       "name": "United States",
       "slug": "united-states",
-      "offerCount": 384,
-      "couponCount": 78,
-      "dealCount": 306
+      "offerCount": 387,
+      "couponCount": 80,
+      "dealCount": 307
     }
   ],
   "files": {
