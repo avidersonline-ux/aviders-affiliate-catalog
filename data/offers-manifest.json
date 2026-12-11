@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-10T07:36:36.680Z",
-  "effectiveDate": "2026-12-10",
+  "generatedAt": "2026-12-11T09:12:59.604Z",
+  "effectiveDate": "2026-12-11",
   "source": "source/offers.csv + Cuelinks /offers",
   "sourceRows": 1982,
   "partners": {
@@ -12,30 +12,30 @@
   "cuelinks": {
     "apiBase": "https://developers.cuelinks.com/pub_api/v3",
     "accessStatus": "open",
-    "campaignsReturned": 1523,
-    "campaignsReportedTotal": 1523,
-    "liveOffersReturned": 1026,
-    "liveOffersReportedTotal": 1026
+    "campaignsReturned": 1516,
+    "campaignsReportedTotal": 1516,
+    "liveOffersReturned": 1036,
+    "liveOffersReportedTotal": 1036
   },
   "validation": {
     "csvCuelinksWithoutCampaignId": 0,
-    "csvCuelinksInactiveCampaign": 1067,
+    "csvCuelinksInactiveCampaign": 1080,
     "csvCuelinksWithoutCountry": 0,
     "csvCuelinksRejectedByDateOrStatus": 48,
     "csvNonCuelinksRejectedByDateOrStatus": 0,
     "apiOffersWithoutCampaign": 0,
     "apiOffersWithoutCountry": 0,
     "apiOffersRejectedByDate": 15,
-    "csvOffersPublished": 2158,
-    "apiOffersPublished": 2376,
-    "expandedOffersBeforeDedupe": 4534,
-    "activeOffersAfterDedupe": 4532
+    "csvOffersPublished": 2145,
+    "apiOffersPublished": 2386,
+    "expandedOffersBeforeDedupe": 4531,
+    "activeOffersAfterDedupe": 4529
   },
-  "activeOffers": 4532,
-  "coupons": 1178,
-  "deals": 3354,
-  "merchants": 274,
-  "categories": 20,
+  "activeOffers": 4529,
+  "coupons": 1185,
+  "deals": 3344,
+  "merchants": 268,
+  "categories": 19,
   "countries": 10,
   "allowedCountries": [
     "IN",
@@ -82,9 +82,9 @@
       "iso": "IN",
       "name": "India",
       "slug": "india",
-      "offerCount": 1763,
-      "couponCount": 547,
-      "dealCount": 1216
+      "offerCount": 1760,
+      "couponCount": 554,
+      "dealCount": 1206
     },
     {
       "id": "110",
