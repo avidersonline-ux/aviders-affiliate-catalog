@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-12T09:30:01.891Z",
-  "effectiveDate": "2026-12-12",
+  "generatedAt": "2026-12-13T07:32:14.119Z",
+  "effectiveDate": "2026-12-13",
   "total": 251,
   "merchants": [
     {
@@ -56,9 +56,9 @@
       "id": "airindia",
       "name": "Airindia",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/5622/medium/New_Project_-_2024-03-20T124625.923.png?1710938813",
-      "offerCount": 22,
+      "offerCount": 25,
       "couponCount": 7,
-      "dealCount": 15
+      "dealCount": 18
     },
     {
       "id": "airpaz",
@@ -88,8 +88,8 @@
       "id": "ajio-gram",
       "name": "Ajio Gram",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/9568/medium/download_%2886%29.jpg?1738783392",
-      "offerCount": 9,
-      "couponCount": 7,
+      "offerCount": 8,
+      "couponCount": 6,
       "dealCount": 2
     },
     {
@@ -160,8 +160,8 @@
       "id": "biba",
       "name": "Biba",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/2172/medium/logo20250811-2184298-s4ecop.jpg?1754923730",
-      "offerCount": 9,
-      "couponCount": 0,
+      "offerCount": 10,
+      "couponCount": 1,
       "dealCount": 9
     },
     {
@@ -248,9 +248,9 @@
       "id": "boldfit",
       "name": "Boldfit",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/76498/medium/Screenshot_2026-08-02_212110.png?1785705840",
-      "offerCount": 3,
+      "offerCount": 2,
       "couponCount": 0,
-      "dealCount": 3
+      "dealCount": 2
     },
     {
       "id": "bookchor",
@@ -328,9 +328,9 @@
       "id": "chumbak",
       "name": "Chumbak",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/1809/medium/Chumbak.png?1489146900",
-      "offerCount": 6,
+      "offerCount": 9,
       "couponCount": 0,
-      "dealCount": 6
+      "dealCount": 9
     },
     {
       "id": "cleartrip-hotels",
@@ -416,9 +416,9 @@
       "id": "digihaat",
       "name": "Digihaat",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/56436/medium/Screenshot_2026-04-23_155915.jpg?1776959981",
-      "offerCount": 26,
+      "offerCount": 24,
       "couponCount": 19,
-      "dealCount": 7
+      "dealCount": 5
     },
     {
       "id": "doba",
@@ -431,9 +431,9 @@
     {
       "id": "domain-com",
       "name": "Domain.com",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/4647/medium/New_Project_-_2022-02-18T175105.976.png?1645206719",
-      "offerCount": 40,
-      "couponCount": 30,
+      "logoUrl": "https://cdn0.cuelinks.com/campaigns/4647/original/New_Project_-_2022-02-18T175105.976.png?1645186919",
+      "offerCount": 30,
+      "couponCount": 20,
       "dealCount": 10
     },
     {
@@ -695,10 +695,10 @@
     {
       "id": "hamara-mall",
       "name": "Hamara Mall",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/57751/medium/Logo_For_Hamara_Mall.png?1781184362",
-      "offerCount": 5,
-      "couponCount": 3,
-      "dealCount": 2
+      "logoUrl": "https://cdn0.cuelinks.com/campaigns/57751/original/Logo_For_Hamara_Mall.png?1781164562",
+      "offerCount": 3,
+      "couponCount": 2,
+      "dealCount": 1
     },
     {
       "id": "hammer",
@@ -936,9 +936,9 @@
       "id": "krvvy",
       "name": "Krvvy",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/85567/medium/Screenshot_2026-12-07_153912.png?1796658096",
-      "offerCount": 1,
+      "offerCount": 2,
       "couponCount": 0,
-      "dealCount": 1
+      "dealCount": 2
     },
     {
       "id": "kt-life",
@@ -992,9 +992,9 @@
       "id": "libas",
       "name": "Libas",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4613/medium/logo20250811-2181357-1v0dscf.jpg?1754923613",
-      "offerCount": 7,
-      "couponCount": 0,
-      "dealCount": 7
+      "offerCount": 9,
+      "couponCount": 1,
+      "dealCount": 8
     },
     {
       "id": "livestorm",
@@ -1120,9 +1120,9 @@
       "id": "muscleblaze",
       "name": "Muscleblaze",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4424/medium/logo20250811-2184298-nkjudb.jpg?1754923631",
-      "offerCount": 13,
+      "offerCount": 12,
       "couponCount": 10,
-      "dealCount": 3
+      "dealCount": 2
     },
     {
       "id": "muscletech",
@@ -1424,17 +1424,17 @@
       "id": "r-for-rabbit",
       "name": "R for Rabbit",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4726/medium/logo20250811-880075-5fgge5.jpg?1754923835",
-      "offerCount": 6,
-      "couponCount": 6,
+      "offerCount": 5,
+      "couponCount": 5,
       "dealCount": 0
     },
     {
       "id": "rail-yatri",
       "name": "Rail Yatri",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/3307/original/Rail-Yatri.png?1545642075",
-      "offerCount": 2,
-      "couponCount": 2,
-      "dealCount": 0
+      "logoUrl": "https://cdn0.cuelinks.com/campaigns/3307/medium/railyatri.png?1793698859",
+      "offerCount": 6,
+      "couponCount": 5,
+      "dealCount": 1
     },
     {
       "id": "razer",
@@ -1664,9 +1664,9 @@
       "id": "sugar-cosmetics",
       "name": "Sugar Cosmetics",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/3666/medium/Sugar.png?1531928849",
-      "offerCount": 7,
+      "offerCount": 9,
       "couponCount": 3,
-      "dealCount": 4
+      "dealCount": 6
     },
     {
       "id": "superyou",
@@ -1744,9 +1744,9 @@
       "id": "the-wallet-store",
       "name": "The Wallet Store",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/79312/medium/Screenshot_2026-09-01_123602.png?1788266406",
-      "offerCount": 3,
+      "offerCount": 4,
       "couponCount": 0,
-      "dealCount": 3
+      "dealCount": 4
     },
     {
       "id": "themancompany",
@@ -1984,8 +1984,8 @@
       "id": "zandu-care",
       "name": "Zandu Care",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4199/medium/Zandu.jpeg?1601914580",
-      "offerCount": 6,
-      "couponCount": 2,
+      "offerCount": 5,
+      "couponCount": 1,
       "dealCount": 4
     },
     {
