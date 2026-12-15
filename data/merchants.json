@@ -1,8 +1,8 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-13T07:32:14.119Z",
-  "effectiveDate": "2026-12-13",
-  "total": 251,
+  "generatedAt": "2026-12-15T20:52:05.761Z",
+  "effectiveDate": "2026-12-16",
+  "total": 252,
   "merchants": [
     {
       "id": "acer",
@@ -56,9 +56,9 @@
       "id": "airindia",
       "name": "Airindia",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/5622/medium/New_Project_-_2024-03-20T124625.923.png?1710938813",
-      "offerCount": 25,
+      "offerCount": 26,
       "couponCount": 7,
-      "dealCount": 18
+      "dealCount": 19
     },
     {
       "id": "airpaz",
@@ -176,8 +176,8 @@
       "id": "big-muscles",
       "name": "Big Muscles",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/11174/medium/download.png?1747143804",
-      "offerCount": 3,
-      "couponCount": 1,
+      "offerCount": 2,
+      "couponCount": 0,
       "dealCount": 2
     },
     {
@@ -288,9 +288,9 @@
       "id": "bytepe",
       "name": "Bytepe",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/66922/medium/Screenshot_2026-07-15_171805.jpg?1784135903",
-      "offerCount": 7,
+      "offerCount": 6,
       "couponCount": 0,
-      "dealCount": 7
+      "dealCount": 6
     },
     {
       "id": "campus-shoes",
@@ -416,9 +416,9 @@
       "id": "digihaat",
       "name": "Digihaat",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/56436/medium/Screenshot_2026-04-23_155915.jpg?1776959981",
-      "offerCount": 24,
+      "offerCount": 21,
       "couponCount": 19,
-      "dealCount": 5
+      "dealCount": 2
     },
     {
       "id": "doba",
@@ -451,6 +451,14 @@
       "offerCount": 17,
       "couponCount": 4,
       "dealCount": 13
+    },
+    {
+      "id": "dreamhost",
+      "name": "DreamHost",
+      "logoUrl": "https://cdn0.cuelinks.com/campaigns/6202/medium/Screenshot_2024-02-26_112718.png?1708947315",
+      "offerCount": 10,
+      "couponCount": 0,
+      "dealCount": 10
     },
     {
       "id": "dutch",
@@ -632,9 +640,9 @@
       "id": "gharsoaps",
       "name": "GharSoaps",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/34089/original/Gharsoap.jpeg?1759744885",
-      "offerCount": 26,
+      "offerCount": 25,
       "couponCount": 8,
-      "dealCount": 18
+      "dealCount": 17
     },
     {
       "id": "gitmind",
@@ -643,6 +651,14 @@
       "offerCount": 60,
       "couponCount": 0,
       "dealCount": 60
+    },
+    {
+      "id": "gl-inet",
+      "name": "GL-inet",
+      "logoUrl": "https://cdn0.cuelinks.com/campaigns/27618/medium/Screenshot_2026-12-14_170153.png?1797268422",
+      "offerCount": 10,
+      "couponCount": 0,
+      "dealCount": 10
     },
     {
       "id": "gobble",
@@ -712,9 +728,9 @@
       "id": "havells",
       "name": "Havells",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/3956/medium/Havelles.png?1579881690",
-      "offerCount": 15,
+      "offerCount": 18,
       "couponCount": 4,
-      "dealCount": 11
+      "dealCount": 14
     },
     {
       "id": "healthkart",
@@ -744,9 +760,9 @@
       "id": "hyugalife",
       "name": "Hyugalife",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/5280/medium/logo20250811-2181357-1o3pevk.jpg?1754923504",
-      "offerCount": 19,
+      "offerCount": 20,
       "couponCount": 3,
-      "dealCount": 16
+      "dealCount": 17
     },
     {
       "id": "ibacosmetics",
@@ -863,9 +879,9 @@
     {
       "id": "kapiva",
       "name": "Kapiva",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/3949/original/kapiva.png?1579089755",
-      "offerCount": 15,
-      "couponCount": 7,
+      "logoUrl": "https://cdn0.cuelinks.com/campaigns/3949/medium/kapiva.png?1579109555",
+      "offerCount": 16,
+      "couponCount": 8,
       "dealCount": 8
     },
     {
@@ -1072,9 +1088,9 @@
       "id": "medibuddy",
       "name": "MediBuddy",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4399/medium/New_Project_%2822%29_%281%29.png?1621269592",
-      "offerCount": 3,
-      "couponCount": 1,
-      "dealCount": 2
+      "offerCount": 5,
+      "couponCount": 2,
+      "dealCount": 3
     },
     {
       "id": "milton",
@@ -1120,9 +1136,9 @@
       "id": "muscleblaze",
       "name": "Muscleblaze",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4424/medium/logo20250811-2184298-nkjudb.jpg?1754923631",
-      "offerCount": 12,
-      "couponCount": 10,
-      "dealCount": 2
+      "offerCount": 17,
+      "couponCount": 14,
+      "dealCount": 3
     },
     {
       "id": "muscletech",
@@ -1269,14 +1285,6 @@
       "dealCount": 0
     },
     {
-      "id": "only",
-      "name": "Only",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/3650/original/only.png?1530166436",
-      "offerCount": 4,
-      "couponCount": 1,
-      "dealCount": 3
-    },
-    {
       "id": "onspace-ai",
       "name": "OnSpace AI",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/55426/original/open-uri20260409-2004774-tmunlb.?1775737994",
@@ -1392,9 +1400,9 @@
       "id": "plum-goodness",
       "name": "Plum Goodness",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4098/original/Plam.png?1593693725",
-      "offerCount": 10,
+      "offerCount": 9,
       "couponCount": 1,
-      "dealCount": 9
+      "dealCount": 8
     },
     {
       "id": "powersutra",
@@ -1424,8 +1432,8 @@
       "id": "r-for-rabbit",
       "name": "R for Rabbit",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4726/medium/logo20250811-880075-5fgge5.jpg?1754923835",
-      "offerCount": 5,
-      "couponCount": 5,
+      "offerCount": 4,
+      "couponCount": 4,
       "dealCount": 0
     },
     {
@@ -1456,9 +1464,9 @@
       "id": "realme",
       "name": "RealMe",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/3902/original/RealMe.png?1570851423",
-      "offerCount": 13,
+      "offerCount": 14,
       "couponCount": 0,
-      "dealCount": 13
+      "dealCount": 14
     },
     {
       "id": "reclaim-ai",
@@ -1573,14 +1581,6 @@
       "dealCount": 3
     },
     {
-      "id": "skillshare",
-      "name": "skillshare",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/4342/medium/Skillshare-Storelogo.jpg?1672230123",
-      "offerCount": 20,
-      "couponCount": 0,
-      "dealCount": 20
-    },
-    {
       "id": "skylum",
       "name": "skylum",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/6257/medium/download_%2879%29.jpg?1729622351",
@@ -1592,9 +1592,9 @@
       "id": "sleepwell",
       "name": "Sleepwell",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/5586/medium/logo20250811-880075-1ytx0zk.jpg?1754923490",
-      "offerCount": 11,
+      "offerCount": 12,
       "couponCount": 1,
-      "dealCount": 10
+      "dealCount": 11
     },
     {
       "id": "sleepycat",
@@ -1696,8 +1696,8 @@
       "id": "switcher-studio",
       "name": "Switcher Studio",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/6250/original/switcher-studio-logo-horiz.68b68b0b.png?1710247221",
-      "offerCount": 90,
-      "couponCount": 10,
+      "offerCount": 80,
+      "couponCount": 0,
       "dealCount": 80
     },
     {
@@ -1824,17 +1824,17 @@
       "id": "trip-com",
       "name": "Trip.com",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/3529/medium/trip.png?1520861735",
-      "offerCount": 70,
+      "offerCount": 60,
       "couponCount": 40,
-      "dealCount": 30
+      "dealCount": 20
     },
     {
       "id": "tripo",
       "name": "Tripo",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/79324/medium/New_Project_-_2026-09-10T132046.060.png?1789046470",
-      "offerCount": 10,
-      "couponCount": 0,
-      "dealCount": 10
+      "offerCount": 30,
+      "couponCount": 10,
+      "dealCount": 20
     },
     {
       "id": "truebasics",
@@ -1912,9 +1912,9 @@
       "id": "vietnamairlines",
       "name": "Vietnamairlines",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/26149/original/Screenshot_2026-09-18_110430.png?1789709690",
-      "offerCount": 100,
+      "offerCount": 90,
       "couponCount": 40,
-      "dealCount": 60
+      "dealCount": 50
     },
     {
       "id": "vijay-sales",
@@ -1968,9 +1968,9 @@
       "id": "world-of-asaya",
       "name": "World of Asaya",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/6458/medium/New_Project_-_2024-04-16T124642.979.png?1713271624",
-      "offerCount": 14,
+      "offerCount": 18,
       "couponCount": 0,
-      "dealCount": 14
+      "dealCount": 18
     },
     {
       "id": "world-of-warships",
@@ -1981,12 +1981,20 @@
       "dealCount": 40
     },
     {
+      "id": "yes-bank-novio-credit-card",
+      "name": "Yes Bank - Novio Credit Card",
+      "logoUrl": "https://cdn0.cuelinks.com/campaigns/85776/medium/Novio_-_Image.png?1796924372",
+      "offerCount": 1,
+      "couponCount": 0,
+      "dealCount": 1
+    },
+    {
       "id": "zandu-care",
       "name": "Zandu Care",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4199/medium/Zandu.jpeg?1601914580",
-      "offerCount": 5,
+      "offerCount": 8,
       "couponCount": 1,
-      "dealCount": 4
+      "dealCount": 7
     },
     {
       "id": "zen-hotels",

@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-13T07:32:14.119Z",
-  "effectiveDate": "2026-12-13",
+  "generatedAt": "2026-12-15T20:52:05.761Z",
+  "effectiveDate": "2026-12-16",
   "total": 19,
   "categories": [
     {
@@ -28,23 +28,23 @@
     {
       "id": "education",
       "name": "Education",
-      "offerCount": 54,
+      "offerCount": 34,
       "couponCount": 2,
-      "dealCount": 52
+      "dealCount": 32
     },
     {
       "id": "electronics",
       "name": "Electronics",
-      "offerCount": 149,
-      "couponCount": 15,
-      "dealCount": 134
+      "offerCount": 158,
+      "couponCount": 14,
+      "dealCount": 144
     },
     {
       "id": "entertainment",
       "name": "Entertainment",
       "offerCount": 258,
-      "couponCount": 56,
-      "dealCount": 202
+      "couponCount": 55,
+      "dealCount": 203
     },
     {
       "id": "fashion",
@@ -63,30 +63,30 @@
     {
       "id": "flowers-and-gifts",
       "name": "Flowers & Gifts",
-      "offerCount": 46,
+      "offerCount": 47,
       "couponCount": 6,
-      "dealCount": 40
+      "dealCount": 41
     },
     {
       "id": "food-and-grocery",
       "name": "Food & Grocery",
-      "offerCount": 270,
+      "offerCount": 272,
       "couponCount": 64,
-      "dealCount": 206
+      "dealCount": 208
     },
     {
       "id": "gaming",
       "name": "Gaming",
-      "offerCount": 83,
+      "offerCount": 84,
       "couponCount": 14,
-      "dealCount": 69
+      "dealCount": 70
     },
     {
       "id": "health-and-beauty",
       "name": "Health & Beauty",
-      "offerCount": 655,
-      "couponCount": 160,
-      "dealCount": 495
+      "offerCount": 659,
+      "couponCount": 162,
+      "dealCount": 497
     },
     {
       "id": "home-and-kitchen",
@@ -98,44 +98,44 @@
     {
       "id": "mobiles",
       "name": "Mobiles",
-      "offerCount": 17,
+      "offerCount": 16,
       "couponCount": 0,
-      "dealCount": 17
+      "dealCount": 16
     },
     {
       "id": "others",
       "name": "Others",
-      "offerCount": 188,
-      "couponCount": 27,
-      "dealCount": 161
+      "offerCount": 199,
+      "couponCount": 37,
+      "dealCount": 162
     },
     {
       "id": "services",
       "name": "Services",
-      "offerCount": 781,
-      "couponCount": 160,
-      "dealCount": 621
+      "offerCount": 789,
+      "couponCount": 159,
+      "dealCount": 630
     },
     {
       "id": "software",
       "name": "Software",
       "offerCount": 524,
-      "couponCount": 42,
-      "dealCount": 482
+      "couponCount": 32,
+      "dealCount": 492
     },
     {
       "id": "sports",
       "name": "Sports",
-      "offerCount": 182,
-      "couponCount": 51,
-      "dealCount": 131
+      "offerCount": 186,
+      "couponCount": 53,
+      "dealCount": 133
     },
     {
       "id": "travel",
       "name": "Travel",
-      "offerCount": 1174,
+      "offerCount": 1155,
       "couponCount": 595,
-      "dealCount": 579
+      "dealCount": 560
     }
   ]
 }
