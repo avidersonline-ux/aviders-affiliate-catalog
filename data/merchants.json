@@ -1,8 +1,8 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-15T20:52:05.761Z",
+  "generatedAt": "2026-12-16T08:30:34.444Z",
   "effectiveDate": "2026-12-16",
-  "total": 252,
+  "total": 251,
   "merchants": [
     {
       "id": "acer",
@@ -239,9 +239,9 @@
     {
       "id": "boat",
       "name": "Boat",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/4232/original/New_Project_%2851%29_%281%29.png?1603884221",
-      "offerCount": 16,
-      "couponCount": 11,
+      "logoUrl": "https://cdn0.cuelinks.com/campaigns/4232/medium/New_Project_%2851%29_%281%29.png?1603904021",
+      "offerCount": 17,
+      "couponCount": 12,
       "dealCount": 5
     },
     {
@@ -765,14 +765,6 @@
       "dealCount": 17
     },
     {
-      "id": "ibacosmetics",
-      "name": "Ibacosmetics",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/3937/original/ibacosmetics.png?1576654629",
-      "offerCount": 5,
-      "couponCount": 0,
-      "dealCount": 5
-    },
-    {
       "id": "imyfone",
       "name": "iMyFone",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4830/medium/iMyFone_logo_en_header.png?1700838001",
@@ -920,8 +912,8 @@
       "id": "klook",
       "name": "Klook",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/3553/medium/New_Project_-_2025-05-29T172428.907.png?1748539486",
-      "offerCount": 600,
-      "couponCount": 400,
+      "offerCount": 610,
+      "couponCount": 410,
       "dealCount": 200
     },
     {
@@ -1168,9 +1160,9 @@
       "id": "mycosiq",
       "name": "Mycosiq",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/20849/medium/Screenshot_2026-06-18_104707.png?1781779638",
-      "offerCount": 3,
+      "offerCount": 5,
       "couponCount": 0,
-      "dealCount": 3
+      "dealCount": 5
     },
     {
       "id": "mymuse",
@@ -1399,9 +1391,9 @@
     {
       "id": "plum-goodness",
       "name": "Plum Goodness",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/4098/original/Plam.png?1593693725",
-      "offerCount": 9,
-      "couponCount": 1,
+      "logoUrl": "https://cdn0.cuelinks.com/campaigns/4098/medium/Plam.png?1593713525",
+      "offerCount": 12,
+      "couponCount": 4,
       "dealCount": 8
     },
     {
@@ -1664,8 +1656,8 @@
       "id": "sugar-cosmetics",
       "name": "Sugar Cosmetics",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/3666/medium/Sugar.png?1531928849",
-      "offerCount": 9,
-      "couponCount": 3,
+      "offerCount": 11,
+      "couponCount": 5,
       "dealCount": 6
     },
     {
