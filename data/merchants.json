@@ -1,8 +1,8 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-17T00:01:18.883Z",
-  "effectiveDate": "2026-12-17",
-  "total": 249,
+  "generatedAt": "2026-12-17T22:01:03.962Z",
+  "effectiveDate": "2026-12-18",
+  "total": 251,
   "merchants": [
     {
       "id": "acer",
@@ -16,9 +16,9 @@
       "id": "adcreative-ai",
       "name": "AdCreative.ai",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/14078/original/adcreative.jpg?1754637167",
-      "offerCount": 20,
+      "offerCount": 30,
       "couponCount": 0,
-      "dealCount": 20
+      "dealCount": 30
     },
     {
       "id": "adventuras",
@@ -232,8 +232,8 @@
       "id": "boat",
       "name": "Boat",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4232/medium/New_Project_%2851%29_%281%29.png?1603904021",
-      "offerCount": 17,
-      "couponCount": 12,
+      "offerCount": 20,
+      "couponCount": 15,
       "dealCount": 5
     },
     {
@@ -527,10 +527,10 @@
     {
       "id": "expressvpn",
       "name": "ExpressVPN",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/7392/original/New_Project_-_2024-07-30T124632.310.png?1722323805",
-      "offerCount": 24,
+      "logoUrl": "https://cdn0.cuelinks.com/campaigns/7392/medium/New_Project_-_2024-07-30T124632.310.png?1722343605",
+      "offerCount": 30,
       "couponCount": 12,
-      "dealCount": 12
+      "dealCount": 18
     },
     {
       "id": "eyejack",
@@ -627,14 +627,6 @@
       "offerCount": 2,
       "couponCount": 2,
       "dealCount": 0
-    },
-    {
-      "id": "geekbuying",
-      "name": "GeekBuying",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/2932/original/download_%2821%29.png?1480074016",
-      "offerCount": 30,
-      "couponCount": 0,
-      "dealCount": 30
     },
     {
       "id": "gharsoaps",
@@ -856,9 +848,9 @@
       "id": "jockey",
       "name": "Jockey",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/2397/medium/image_%287%29_%281%29.png?1785941233",
-      "offerCount": 41,
+      "offerCount": 42,
       "couponCount": 2,
-      "dealCount": 39
+      "dealCount": 40
     },
     {
       "id": "junglescout",
@@ -912,8 +904,8 @@
       "id": "klook",
       "name": "Klook",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/3553/medium/New_Project_-_2025-05-29T172428.907.png?1748539486",
-      "offerCount": 610,
-      "couponCount": 410,
+      "offerCount": 630,
+      "couponCount": 430,
       "dealCount": 200
     },
     {
@@ -1128,9 +1120,9 @@
       "id": "muscleblaze",
       "name": "Muscleblaze",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4424/medium/logo20250811-2184298-nkjudb.jpg?1754923631",
-      "offerCount": 17,
-      "couponCount": 14,
-      "dealCount": 3
+      "offerCount": 14,
+      "couponCount": 12,
+      "dealCount": 2
     },
     {
       "id": "muscletech",
@@ -1192,8 +1184,8 @@
       "id": "neemans",
       "name": "Neemans",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4107/original/logo20250811-880075-yi4hh6.jpg?1754903642",
-      "offerCount": 7,
-      "couponCount": 2,
+      "offerCount": 8,
+      "couponCount": 3,
       "dealCount": 5
     },
     {
@@ -1280,9 +1272,9 @@
       "id": "oppo-india",
       "name": "Oppo India",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4386/medium/New_Project_%2812%29_%281%29.png?1620826016",
-      "offerCount": 4,
+      "offerCount": 6,
       "couponCount": 0,
-      "dealCount": 4
+      "dealCount": 6
     },
     {
       "id": "organic-mandya",
@@ -1387,6 +1379,14 @@
       "offerCount": 2,
       "couponCount": 1,
       "dealCount": 1
+    },
+    {
+      "id": "purevpn",
+      "name": "PureVPN",
+      "logoUrl": "https://cdn0.cuelinks.com/campaigns/3075/medium/logo20250811-2184298-1vzmx96.jpg?1754923660",
+      "offerCount": 10,
+      "couponCount": 0,
+      "dealCount": 10
     },
     {
       "id": "quench",
@@ -1546,6 +1546,14 @@
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/152/original/logo20250811-880075-111k8nf.jpg?1754903684",
       "offerCount": 2,
       "couponCount": 2,
+      "dealCount": 0
+    },
+    {
+      "id": "shoptupperware",
+      "name": "Shoptupperware",
+      "logoUrl": "https://cdn0.cuelinks.com/campaigns/64909/medium/Screenshot_2026-08-13_133922.png?1786631684",
+      "offerCount": 1,
+      "couponCount": 1,
       "dealCount": 0
     },
     {
@@ -1752,8 +1760,8 @@
       "id": "timex",
       "name": "Timex",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4638/medium/New_Project_-_2022-02-09T180721.963.png?1644430086",
-      "offerCount": 14,
-      "couponCount": 5,
+      "offerCount": 15,
+      "couponCount": 6,
       "dealCount": 9
     },
     {
@@ -1853,6 +1861,14 @@
       "dealCount": 80
     },
     {
+      "id": "unbounce",
+      "name": "Unbounce",
+      "logoUrl": "https://cdn0.cuelinks.com/campaigns/35312/medium/file_1nxk0vbmuETKBL.png?1762432157",
+      "offerCount": 20,
+      "couponCount": 0,
+      "dealCount": 20
+    },
+    {
       "id": "unipin",
       "name": "Unipin",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/7891/medium/New_Project_-_2024-10-16T104633.394.png?1729075610",
@@ -1864,8 +1880,8 @@
       "id": "uniqlo",
       "name": "Uniqlo",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4482/original/logo20250811-880075-1jz4qbd.jpg?1754903751",
-      "offerCount": 33,
-      "couponCount": 1,
+      "offerCount": 32,
+      "couponCount": 0,
       "dealCount": 32
     },
     {
@@ -1928,9 +1944,9 @@
       "id": "wellbeing-nutrition",
       "name": "Wellbeing Nutrition",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4469/medium/New_Project_-_2021-07-19T113839.854_%281%29.png?1626694815",
-      "offerCount": 37,
+      "offerCount": 28,
       "couponCount": 6,
-      "dealCount": 31
+      "dealCount": 22
     },
     {
       "id": "wishluck",
