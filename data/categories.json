@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-17T22:01:03.962Z",
-  "effectiveDate": "2026-12-18",
+  "generatedAt": "2026-12-18T21:55:45.335Z",
+  "effectiveDate": "2026-12-19",
   "total": 19,
   "categories": [
     {
@@ -42,16 +42,16 @@
     {
       "id": "entertainment",
       "name": "Entertainment",
-      "offerCount": 249,
+      "offerCount": 251,
       "couponCount": 55,
-      "dealCount": 194
+      "dealCount": 196
     },
     {
       "id": "fashion",
       "name": "Fashion",
-      "offerCount": 651,
-      "couponCount": 91,
-      "dealCount": 560
+      "offerCount": 656,
+      "couponCount": 92,
+      "dealCount": 564
     },
     {
       "id": "finance",
@@ -63,16 +63,16 @@
     {
       "id": "flowers-and-gifts",
       "name": "Flowers & Gifts",
-      "offerCount": 47,
+      "offerCount": 49,
       "couponCount": 6,
-      "dealCount": 41
+      "dealCount": 43
     },
     {
       "id": "food-and-grocery",
       "name": "Food & Grocery",
-      "offerCount": 266,
+      "offerCount": 268,
       "couponCount": 63,
-      "dealCount": 203
+      "dealCount": 205
     },
     {
       "id": "gaming",
@@ -84,15 +84,15 @@
     {
       "id": "health-and-beauty",
       "name": "Health & Beauty",
-      "offerCount": 636,
-      "couponCount": 162,
-      "dealCount": 474
+      "offerCount": 653,
+      "couponCount": 161,
+      "dealCount": 492
     },
     {
       "id": "home-and-kitchen",
       "name": "Home & Kitchen",
-      "offerCount": 106,
-      "couponCount": 5,
+      "offerCount": 116,
+      "couponCount": 15,
       "dealCount": 101
     },
     {
@@ -112,9 +112,9 @@
     {
       "id": "services",
       "name": "Services",
-      "offerCount": 801,
+      "offerCount": 831,
       "couponCount": 158,
-      "dealCount": 643
+      "dealCount": 673
     },
     {
       "id": "software",
@@ -133,9 +133,9 @@
     {
       "id": "travel",
       "name": "Travel",
-      "offerCount": 1172,
+      "offerCount": 1173,
       "couponCount": 629,
-      "dealCount": 543
+      "dealCount": 544
     }
   ]
 }
