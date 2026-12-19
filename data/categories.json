@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-18T21:55:45.335Z",
-  "effectiveDate": "2026-12-19",
+  "generatedAt": "2026-12-19T21:13:51.609Z",
+  "effectiveDate": "2026-12-20",
   "total": 19,
   "categories": [
     {
@@ -42,9 +42,9 @@
     {
       "id": "entertainment",
       "name": "Entertainment",
-      "offerCount": 251,
+      "offerCount": 250,
       "couponCount": 55,
-      "dealCount": 196
+      "dealCount": 195
     },
     {
       "id": "fashion",
@@ -70,9 +70,9 @@
     {
       "id": "food-and-grocery",
       "name": "Food & Grocery",
-      "offerCount": 268,
+      "offerCount": 267,
       "couponCount": 63,
-      "dealCount": 205
+      "dealCount": 204
     },
     {
       "id": "gaming",
@@ -84,16 +84,16 @@
     {
       "id": "health-and-beauty",
       "name": "Health & Beauty",
-      "offerCount": 653,
-      "couponCount": 161,
+      "offerCount": 651,
+      "couponCount": 159,
       "dealCount": 492
     },
     {
       "id": "home-and-kitchen",
       "name": "Home & Kitchen",
-      "offerCount": 116,
+      "offerCount": 115,
       "couponCount": 15,
-      "dealCount": 101
+      "dealCount": 100
     },
     {
       "id": "mobiles",
@@ -112,9 +112,9 @@
     {
       "id": "services",
       "name": "Services",
-      "offerCount": 831,
+      "offerCount": 830,
       "couponCount": 158,
-      "dealCount": 673
+      "dealCount": 672
     },
     {
       "id": "software",
@@ -133,9 +133,9 @@
     {
       "id": "travel",
       "name": "Travel",
-      "offerCount": 1173,
-      "couponCount": 629,
-      "dealCount": 544
+      "offerCount": 1145,
+      "couponCount": 599,
+      "dealCount": 546
     }
   ]
 }

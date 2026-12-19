@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-18T21:55:45.335Z",
-  "effectiveDate": "2026-12-19",
+  "generatedAt": "2026-12-19T21:13:51.609Z",
+  "effectiveDate": "2026-12-20",
   "total": 251,
   "merchants": [
     {
@@ -56,9 +56,9 @@
       "id": "airindia",
       "name": "Airindia",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/5622/medium/New_Project_-_2024-03-20T124625.923.png?1710938813",
-      "offerCount": 26,
+      "offerCount": 28,
       "couponCount": 7,
-      "dealCount": 19
+      "dealCount": 21
     },
     {
       "id": "airpaz",
@@ -152,9 +152,9 @@
       "id": "biba",
       "name": "Biba",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/2172/medium/logo20250811-2184298-s4ecop.jpg?1754923730",
-      "offerCount": 10,
+      "offerCount": 12,
       "couponCount": 1,
-      "dealCount": 9
+      "dealCount": 11
     },
     {
       "id": "big-muscle",
@@ -247,10 +247,10 @@
     {
       "id": "bombay-shaving-company",
       "name": "Bombay Shaving Company",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/3484/medium/logo20250811-2184298-1n56zaq.jpg?1754923545",
-      "offerCount": 2,
+      "logoUrl": "https://cdn0.cuelinks.com/campaigns/3484/original/logo20250811-2184298-1n56zaq.jpg?1754903745",
+      "offerCount": 1,
       "couponCount": 0,
-      "dealCount": 2
+      "dealCount": 1
     },
     {
       "id": "bookchor",
@@ -328,9 +328,9 @@
       "id": "chumbak",
       "name": "Chumbak",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/1809/medium/Chumbak.png?1489146900",
-      "offerCount": 9,
+      "offerCount": 8,
       "couponCount": 0,
-      "dealCount": 9
+      "dealCount": 8
     },
     {
       "id": "cleartrip-hotels",
@@ -616,8 +616,8 @@
       "id": "fytika",
       "name": "Fytika",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/14357/medium/New_Project_-_2025-08-08T190143.104.png?1754679718",
-      "offerCount": 7,
-      "couponCount": 3,
+      "offerCount": 6,
+      "couponCount": 2,
       "dealCount": 4
     },
     {
@@ -904,8 +904,8 @@
       "id": "klook",
       "name": "Klook",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/3553/medium/New_Project_-_2025-05-29T172428.907.png?1748539486",
-      "offerCount": 630,
-      "couponCount": 430,
+      "offerCount": 610,
+      "couponCount": 410,
       "dealCount": 200
     },
     {
@@ -936,9 +936,9 @@
       "id": "krvvy",
       "name": "Krvvy",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/85567/medium/Screenshot_2026-12-07_153912.png?1796658096",
-      "offerCount": 3,
+      "offerCount": 2,
       "couponCount": 0,
-      "dealCount": 3
+      "dealCount": 2
     },
     {
       "id": "kt-life",
@@ -1120,8 +1120,8 @@
       "id": "muscleblaze",
       "name": "Muscleblaze",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4424/medium/logo20250811-2184298-nkjudb.jpg?1754923631",
-      "offerCount": 14,
-      "couponCount": 12,
+      "offerCount": 13,
+      "couponCount": 11,
       "dealCount": 2
     },
     {
@@ -1320,9 +1320,9 @@
       "id": "pantaloons",
       "name": "Pantaloons",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/3941/medium/logo20250811-2184298-1k308c9.jpg?1754923651",
-      "offerCount": 10,
+      "offerCount": 9,
       "couponCount": 4,
-      "dealCount": 6
+      "dealCount": 5
     },
     {
       "id": "pebblecart",
@@ -1808,8 +1808,8 @@
       "id": "trip-com",
       "name": "Trip.com",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/3529/medium/trip.png?1520861735",
-      "offerCount": 60,
-      "couponCount": 40,
+      "offerCount": 50,
+      "couponCount": 30,
       "dealCount": 20
     },
     {
