@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-19T21:13:51.609Z",
-  "effectiveDate": "2026-12-20",
+  "generatedAt": "2026-12-20T21:32:55.665Z",
+  "effectiveDate": "2026-12-21",
   "total": 19,
   "categories": [
     {
@@ -42,9 +42,9 @@
     {
       "id": "entertainment",
       "name": "Entertainment",
-      "offerCount": 250,
+      "offerCount": 249,
       "couponCount": 55,
-      "dealCount": 195
+      "dealCount": 194
     },
     {
       "id": "fashion",
@@ -70,9 +70,9 @@
     {
       "id": "food-and-grocery",
       "name": "Food & Grocery",
-      "offerCount": 267,
+      "offerCount": 266,
       "couponCount": 63,
-      "dealCount": 204
+      "dealCount": 203
     },
     {
       "id": "gaming",
@@ -112,9 +112,9 @@
     {
       "id": "services",
       "name": "Services",
-      "offerCount": 830,
+      "offerCount": 829,
       "couponCount": 158,
-      "dealCount": 672
+      "dealCount": 671
     },
     {
       "id": "software",

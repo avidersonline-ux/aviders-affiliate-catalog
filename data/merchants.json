@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-19T21:13:51.609Z",
-  "effectiveDate": "2026-12-20",
+  "generatedAt": "2026-12-20T21:32:55.665Z",
+  "effectiveDate": "2026-12-21",
   "total": 251,
   "merchants": [
     {
@@ -1984,9 +1984,9 @@
       "id": "zandu-care",
       "name": "Zandu Care",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4199/medium/Zandu.jpeg?1601914580",
-      "offerCount": 8,
+      "offerCount": 7,
       "couponCount": 1,
-      "dealCount": 7
+      "dealCount": 6
     },
     {
       "id": "zen-hotels",
