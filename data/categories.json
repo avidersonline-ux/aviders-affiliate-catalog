@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-20T21:32:55.665Z",
-  "effectiveDate": "2026-12-21",
+  "generatedAt": "2026-12-22T00:30:23.740Z",
+  "effectiveDate": "2026-12-22",
   "total": 19,
   "categories": [
     {
@@ -14,8 +14,8 @@
     {
       "id": "baby-and-kids",
       "name": "Baby & Kids",
-      "offerCount": 42,
-      "couponCount": 28,
+      "offerCount": 43,
+      "couponCount": 29,
       "dealCount": 14
     },
     {
@@ -28,30 +28,30 @@
     {
       "id": "education",
       "name": "Education",
-      "offerCount": 34,
-      "couponCount": 2,
+      "offerCount": 44,
+      "couponCount": 12,
       "dealCount": 32
     },
     {
       "id": "electronics",
       "name": "Electronics",
-      "offerCount": 140,
+      "offerCount": 141,
       "couponCount": 14,
-      "dealCount": 126
+      "dealCount": 127
     },
     {
       "id": "entertainment",
       "name": "Entertainment",
-      "offerCount": 249,
-      "couponCount": 55,
-      "dealCount": 194
+      "offerCount": 251,
+      "couponCount": 56,
+      "dealCount": 195
     },
     {
       "id": "fashion",
       "name": "Fashion",
-      "offerCount": 656,
+      "offerCount": 659,
       "couponCount": 92,
-      "dealCount": 564
+      "dealCount": 567
     },
     {
       "id": "finance",
@@ -63,16 +63,16 @@
     {
       "id": "flowers-and-gifts",
       "name": "Flowers & Gifts",
-      "offerCount": 49,
+      "offerCount": 50,
       "couponCount": 6,
-      "dealCount": 43
+      "dealCount": 44
     },
     {
       "id": "food-and-grocery",
       "name": "Food & Grocery",
-      "offerCount": 266,
+      "offerCount": 267,
       "couponCount": 63,
-      "dealCount": 203
+      "dealCount": 204
     },
     {
       "id": "gaming",
@@ -84,50 +84,50 @@
     {
       "id": "health-and-beauty",
       "name": "Health & Beauty",
-      "offerCount": 651,
-      "couponCount": 159,
-      "dealCount": 492
+      "offerCount": 654,
+      "couponCount": 160,
+      "dealCount": 494
     },
     {
       "id": "home-and-kitchen",
       "name": "Home & Kitchen",
-      "offerCount": 115,
+      "offerCount": 116,
       "couponCount": 15,
-      "dealCount": 100
+      "dealCount": 101
     },
     {
       "id": "mobiles",
       "name": "Mobiles",
-      "offerCount": 18,
+      "offerCount": 19,
       "couponCount": 0,
-      "dealCount": 18
+      "dealCount": 19
     },
     {
       "id": "others",
       "name": "Others",
-      "offerCount": 198,
-      "couponCount": 37,
-      "dealCount": 161
+      "offerCount": 209,
+      "couponCount": 47,
+      "dealCount": 162
     },
     {
       "id": "services",
       "name": "Services",
-      "offerCount": 829,
+      "offerCount": 821,
       "couponCount": 158,
-      "dealCount": 671
+      "dealCount": 663
     },
     {
       "id": "software",
       "name": "Software",
-      "offerCount": 564,
+      "offerCount": 574,
       "couponCount": 42,
-      "dealCount": 522
+      "dealCount": 532
     },
     {
       "id": "sports",
       "name": "Sports",
-      "offerCount": 187,
-      "couponCount": 54,
+      "offerCount": 189,
+      "couponCount": 56,
       "dealCount": 133
     },
     {

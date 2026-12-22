@@ -1,8 +1,8 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-20T21:32:55.665Z",
-  "effectiveDate": "2026-12-21",
-  "total": 251,
+  "generatedAt": "2026-12-22T00:30:23.740Z",
+  "effectiveDate": "2026-12-22",
+  "total": 252,
   "merchants": [
     {
       "id": "acer",
@@ -168,8 +168,8 @@
       "id": "big-muscles",
       "name": "Big Muscles",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/11174/medium/download.png?1747143804",
-      "offerCount": 2,
-      "couponCount": 0,
+      "offerCount": 3,
+      "couponCount": 1,
       "dealCount": 2
     },
     {
@@ -288,9 +288,9 @@
       "id": "bytepe",
       "name": "Bytepe",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/66922/medium/Screenshot_2026-07-15_171805.jpg?1784135903",
-      "offerCount": 7,
+      "offerCount": 8,
       "couponCount": 0,
-      "dealCount": 7
+      "dealCount": 8
     },
     {
       "id": "campus-shoes",
@@ -304,9 +304,9 @@
       "id": "cashify",
       "name": "Cashify",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/3433/medium/Cashify.png?1511896634",
-      "offerCount": 7,
+      "offerCount": 8,
       "couponCount": 0,
-      "dealCount": 7
+      "dealCount": 8
     },
     {
       "id": "castmagic",
@@ -328,9 +328,9 @@
       "id": "chumbak",
       "name": "Chumbak",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/1809/medium/Chumbak.png?1489146900",
-      "offerCount": 8,
+      "offerCount": 10,
       "couponCount": 0,
-      "dealCount": 8
+      "dealCount": 10
     },
     {
       "id": "cleartrip-hotels",
@@ -368,8 +368,8 @@
       "id": "coursera",
       "name": "Coursera",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/3086/original/Cour.png?1490858917",
-      "offerCount": 30,
-      "couponCount": 0,
+      "offerCount": 40,
+      "couponCount": 10,
       "dealCount": 30
     },
     {
@@ -392,8 +392,8 @@
       "id": "decathlon",
       "name": "Decathlon",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/2248/original/download_%281%29.png?1473674858",
-      "offerCount": 7,
-      "couponCount": 1,
+      "offerCount": 8,
+      "couponCount": 2,
       "dealCount": 6
     },
     {
@@ -432,8 +432,8 @@
       "id": "domain-com",
       "name": "Domain.com",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4647/original/New_Project_-_2022-02-18T175105.976.png?1645186919",
-      "offerCount": 30,
-      "couponCount": 20,
+      "offerCount": 40,
+      "couponCount": 30,
       "dealCount": 10
     },
     {
@@ -451,14 +451,6 @@
       "offerCount": 17,
       "couponCount": 4,
       "dealCount": 13
-    },
-    {
-      "id": "dreamhost",
-      "name": "DreamHost",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/6202/medium/Screenshot_2024-02-26_112718.png?1708947315",
-      "offerCount": 10,
-      "couponCount": 0,
-      "dealCount": 10
     },
     {
       "id": "dutch",
@@ -552,8 +544,8 @@
       "id": "firstcry",
       "name": "Firstcry",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/49/original/FC-Logo-big_store_tagline.png?1582718900",
-      "offerCount": 25,
-      "couponCount": 25,
+      "offerCount": 26,
+      "couponCount": 26,
       "dealCount": 0
     },
     {
@@ -623,10 +615,10 @@
     {
       "id": "fyva",
       "name": "Fyva",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/40125/original/Screenshot_2026-01-28_135912.jpg?1769588972",
-      "offerCount": 2,
+      "logoUrl": "https://cdn0.cuelinks.com/campaigns/40125/medium/Screenshot_2026-01-28_135912.jpg?1769608772",
+      "offerCount": 3,
       "couponCount": 2,
-      "dealCount": 0
+      "dealCount": 1
     },
     {
       "id": "gharsoaps",
@@ -753,8 +745,8 @@
       "name": "Hyugalife",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/5280/medium/logo20250811-2181357-1o3pevk.jpg?1754923504",
       "offerCount": 20,
-      "couponCount": 3,
-      "dealCount": 17
+      "couponCount": 4,
+      "dealCount": 16
     },
     {
       "id": "imyfone",
@@ -768,9 +760,9 @@
       "id": "indian-gifts-portal",
       "name": "Indian Gifts Portal",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/1850/original/New_Project_-_2024-04-08T181136.528.png?1712580112",
-      "offerCount": 12,
+      "offerCount": 13,
       "couponCount": 3,
-      "dealCount": 9
+      "dealCount": 10
     },
     {
       "id": "indulgeo-essentials",
@@ -848,9 +840,9 @@
       "id": "jockey",
       "name": "Jockey",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/2397/medium/image_%287%29_%281%29.png?1785941233",
-      "offerCount": 42,
+      "offerCount": 44,
       "couponCount": 2,
-      "dealCount": 40
+      "dealCount": 42
     },
     {
       "id": "junglescout",
@@ -859,6 +851,14 @@
       "offerCount": 20,
       "couponCount": 0,
       "dealCount": 20
+    },
+    {
+      "id": "just-herbs",
+      "name": "Just Herbs",
+      "logoUrl": "https://cdn0.cuelinks.com/campaigns/3890/medium/Just-Herbs.png?1568818993",
+      "offerCount": 1,
+      "couponCount": 0,
+      "dealCount": 1
     },
     {
       "id": "kapiva",
@@ -1075,6 +1075,14 @@
       "offerCount": 6,
       "couponCount": 2,
       "dealCount": 4
+    },
+    {
+      "id": "meshy",
+      "name": "Meshy",
+      "logoUrl": "https://cdn0.cuelinks.com/campaigns/27586/medium/New_Project_-_2025-11-03T171806.631.png?1762190305",
+      "offerCount": 10,
+      "couponCount": 0,
+      "dealCount": 10
     },
     {
       "id": "milton",
@@ -1823,9 +1831,9 @@
     {
       "id": "truebasics",
       "name": "TrueBasics",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/4095/original/Truebsia.png?1593148651",
-      "offerCount": 3,
-      "couponCount": 3,
+      "logoUrl": "https://cdn0.cuelinks.com/campaigns/4095/medium/Screenshot_2026-09-30_164754.png?1790786904",
+      "offerCount": 4,
+      "couponCount": 4,
       "dealCount": 0
     },
     {
@@ -1944,9 +1952,9 @@
       "id": "wellbeing-nutrition",
       "name": "Wellbeing Nutrition",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4469/original/New_Project_-_2021-07-19T113839.854_%281%29.png?1626675015",
-      "offerCount": 27,
+      "offerCount": 29,
       "couponCount": 5,
-      "dealCount": 22
+      "dealCount": 24
     },
     {
       "id": "wishluck",
