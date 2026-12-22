@@ -1,8 +1,8 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-22T00:30:23.740Z",
-  "effectiveDate": "2026-12-22",
-  "total": 252,
+  "generatedAt": "2026-12-22T23:01:08.135Z",
+  "effectiveDate": "2026-12-23",
+  "total": 255,
   "merchants": [
     {
       "id": "acer",
@@ -56,9 +56,9 @@
       "id": "airindia",
       "name": "Airindia",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/5622/medium/New_Project_-_2024-03-20T124625.923.png?1710938813",
-      "offerCount": 28,
+      "offerCount": 31,
       "couponCount": 7,
-      "dealCount": 21
+      "dealCount": 24
     },
     {
       "id": "airpaz",
@@ -136,8 +136,8 @@
       "id": "bewakoof",
       "name": "Bewakoof",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/1918/original/New_Project_%2837%29_%281%29.png?1602509750",
-      "offerCount": 27,
-      "couponCount": 13,
+      "offerCount": 28,
+      "couponCount": 14,
       "dealCount": 14
     },
     {
@@ -200,9 +200,9 @@
       "id": "bio-organic",
       "name": "Bio Organic",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/85424/medium/Bio_organic.png?1796210100",
-      "offerCount": 2,
+      "offerCount": 4,
       "couponCount": 0,
-      "dealCount": 2
+      "dealCount": 4
     },
     {
       "id": "bitscale",
@@ -245,14 +245,6 @@
       "dealCount": 2
     },
     {
-      "id": "bombay-shaving-company",
-      "name": "Bombay Shaving Company",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/3484/original/logo20250811-2184298-1n56zaq.jpg?1754903745",
-      "offerCount": 1,
-      "couponCount": 0,
-      "dealCount": 1
-    },
-    {
       "id": "bookchor",
       "name": "Bookchor",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/40584/original/New_Project_-_2026-02-26T154812.139.png?1772101110",
@@ -280,8 +272,8 @@
       "id": "buyindusvalley",
       "name": "Buyindusvalley",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/35579/original/Screenshot_2025-11-19_162137.jpg?1763549533",
-      "offerCount": 7,
-      "couponCount": 7,
+      "offerCount": 8,
+      "couponCount": 8,
       "dealCount": 0
     },
     {
@@ -296,8 +288,8 @@
       "id": "campus-shoes",
       "name": "Campus Shoes",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/5589/original/New_Project_-_2023-10-20T152258.998.png?1697795593",
-      "offerCount": 10,
-      "couponCount": 3,
+      "offerCount": 11,
+      "couponCount": 4,
       "dealCount": 7
     },
     {
@@ -448,8 +440,8 @@
       "id": "dot-and-key",
       "name": "Dot & Key",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4879/medium/New_Project_%2831%29.png?1662489839",
-      "offerCount": 17,
-      "couponCount": 4,
+      "offerCount": 18,
+      "couponCount": 5,
       "dealCount": 13
     },
     {
@@ -856,25 +848,25 @@
       "id": "just-herbs",
       "name": "Just Herbs",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/3890/medium/Just-Herbs.png?1568818993",
-      "offerCount": 1,
-      "couponCount": 0,
-      "dealCount": 1
+      "offerCount": 7,
+      "couponCount": 1,
+      "dealCount": 6
     },
     {
       "id": "kapiva",
       "name": "Kapiva",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/3949/original/kapiva.png?1579089755",
-      "offerCount": 15,
-      "couponCount": 7,
+      "offerCount": 16,
+      "couponCount": 8,
       "dealCount": 8
     },
     {
       "id": "kenaz-perfumes",
       "name": "Kenaz Perfumes",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/57577/medium/Screenshot_2026-05-28_101904.png?1779963766",
-      "offerCount": 9,
+      "offerCount": 10,
       "couponCount": 0,
-      "dealCount": 9
+      "dealCount": 10
     },
     {
       "id": "kicks-crew",
@@ -1040,8 +1032,8 @@
       "id": "makemytrip-hotels",
       "name": "MakeMytrip (Hotels)",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/3801/original/logo20250902-1816682-6zb74.jpg?1756809448",
-      "offerCount": 1,
-      "couponCount": 1,
+      "offerCount": 2,
+      "couponCount": 2,
       "dealCount": 0
     },
     {
@@ -1229,6 +1221,22 @@
       "dealCount": 1
     },
     {
+      "id": "nykaa",
+      "name": "Nykaa",
+      "logoUrl": "https://cdn0.cuelinks.com/campaigns/891/original/open-uri20260422-2537676-1o7bz54.?1776836644",
+      "offerCount": 16,
+      "couponCount": 4,
+      "dealCount": 12
+    },
+    {
+      "id": "nykaa-beauty",
+      "name": "Nykaa Beauty",
+      "logoUrl": "https://cdn0.cuelinks.com/campaigns/891/medium/open-uri20260422-2537676-1o7bz54.?1776856444",
+      "offerCount": 11,
+      "couponCount": 4,
+      "dealCount": 7
+    },
+    {
       "id": "ogl-move",
       "name": "OGL Move",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/14183/medium/Screenshot_2025-12-15_182353.png?1765823082",
@@ -1280,9 +1288,9 @@
       "id": "oppo-india",
       "name": "Oppo India",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4386/medium/New_Project_%2812%29_%281%29.png?1620826016",
-      "offerCount": 6,
+      "offerCount": 7,
       "couponCount": 0,
-      "dealCount": 6
+      "dealCount": 7
     },
     {
       "id": "organic-mandya",
@@ -1343,17 +1351,17 @@
     {
       "id": "pepe-jeans",
       "name": "Pepe Jeans",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/6205/original/New_Project_-_2024-02-28T115304.944.png?1709101402",
-      "offerCount": 6,
-      "couponCount": 2,
+      "logoUrl": "https://cdn0.cuelinks.com/campaigns/6205/medium/New_Project_-_2024-02-28T115304.944.png?1709121202",
+      "offerCount": 10,
+      "couponCount": 6,
       "dealCount": 4
     },
     {
       "id": "pepperfry",
       "name": "Pepperfry",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/107/medium/logo20250811-2184298-1qs9p3m.jpg?1754923740",
-      "offerCount": 24,
-      "couponCount": 14,
+      "offerCount": 29,
+      "couponCount": 19,
       "dealCount": 10
     },
     {
@@ -1669,6 +1677,14 @@
       "dealCount": 6
     },
     {
+      "id": "superbottoms",
+      "name": "Superbottoms",
+      "logoUrl": "https://cdn0.cuelinks.com/campaigns/4653/medium/image_%2830%29.png?1647968029",
+      "offerCount": 4,
+      "couponCount": 3,
+      "dealCount": 1
+    },
+    {
       "id": "superyou",
       "name": "SuperYou",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/80640/medium/image.png?1789562365",
@@ -1909,6 +1925,14 @@
       "dealCount": 12
     },
     {
+      "id": "verpex",
+      "name": "Verpex",
+      "logoUrl": "https://cdn0.cuelinks.com/campaigns/7445/medium/images.jpeg?1722968171",
+      "offerCount": 10,
+      "couponCount": 0,
+      "dealCount": 10
+    },
+    {
       "id": "vietnamairlines",
       "name": "Vietnamairlines",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/26149/original/Screenshot_2026-09-18_110430.png?1789709690",
@@ -1952,8 +1976,8 @@
       "id": "wellbeing-nutrition",
       "name": "Wellbeing Nutrition",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4469/original/New_Project_-_2021-07-19T113839.854_%281%29.png?1626675015",
-      "offerCount": 29,
-      "couponCount": 5,
+      "offerCount": 30,
+      "couponCount": 6,
       "dealCount": 24
     },
     {
