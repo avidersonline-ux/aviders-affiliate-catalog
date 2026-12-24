@@ -1,11 +1,11 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-23T22:53:29.520Z",
-  "effectiveDate": "2026-12-24",
+  "generatedAt": "2026-12-24T22:50:01.514Z",
+  "effectiveDate": "2026-12-25",
   "kind": "deals",
-  "total": 3436,
+  "total": 3420,
   "coupons": 0,
-  "deals": 3436,
+  "deals": 3420,
   "countries": [
     {
       "iso": "CA",
@@ -48,9 +48,9 @@
       "id": "252",
       "name": "India",
       "slug": "india",
-      "offerCount": 1225,
+      "offerCount": 1209,
       "couponCount": 0,
-      "dealCount": 1225,
+      "dealCount": 1209,
       "chunks": [
         "data/catalog/deals/in/in-001.json"
       ]

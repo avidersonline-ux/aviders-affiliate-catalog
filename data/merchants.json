@@ -1,8 +1,8 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-23T22:53:29.520Z",
-  "effectiveDate": "2026-12-24",
-  "total": 261,
+  "generatedAt": "2026-12-24T22:50:01.514Z",
+  "effectiveDate": "2026-12-25",
+  "total": 260,
   "merchants": [
     {
       "id": "360totalsecurity",
@@ -16,9 +16,9 @@
       "id": "acer",
       "name": "Acer",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4360/medium/logo20250811-880075-1u1ka4n.jpg?1754923198",
-      "offerCount": 8,
+      "offerCount": 9,
       "couponCount": 2,
-      "dealCount": 6
+      "dealCount": 7
     },
     {
       "id": "adcreative-ai",
@@ -248,9 +248,9 @@
       "id": "boldfit",
       "name": "Boldfit",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/76498/medium/Screenshot_2026-08-02_212110.png?1785705840",
-      "offerCount": 2,
+      "offerCount": 3,
       "couponCount": 0,
-      "dealCount": 2
+      "dealCount": 3
     },
     {
       "id": "bookchor",
@@ -328,9 +328,9 @@
       "id": "chumbak",
       "name": "Chumbak",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/1809/medium/Chumbak.png?1489146900",
-      "offerCount": 10,
+      "offerCount": 12,
       "couponCount": 0,
-      "dealCount": 10
+      "dealCount": 12
     },
     {
       "id": "cleartrip-hotels",
@@ -595,6 +595,14 @@
       "offerCount": 6,
       "couponCount": 0,
       "dealCount": 6
+    },
+    {
+      "id": "freecultr",
+      "name": "Freecultr",
+      "logoUrl": "https://cdn0.cuelinks.com/campaigns/55/medium/Freecultr.jpg?1427468655",
+      "offerCount": 1,
+      "couponCount": 0,
+      "dealCount": 1
     },
     {
       "id": "fuelone",
@@ -936,8 +944,8 @@
       "id": "klook",
       "name": "Klook",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/3553/medium/New_Project_-_2025-05-29T172428.907.png?1748539486",
-      "offerCount": 620,
-      "couponCount": 420,
+      "offerCount": 630,
+      "couponCount": 430,
       "dealCount": 200
     },
     {
@@ -1056,9 +1064,9 @@
       "id": "luvlap",
       "name": "Luvlap",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/56288/original/channels4_profile.jpg?1776774659",
-      "offerCount": 6,
+      "offerCount": 7,
       "couponCount": 1,
-      "dealCount": 5
+      "dealCount": 6
     },
     {
       "id": "magzter",
@@ -1176,9 +1184,9 @@
       "id": "my-designation",
       "name": "My Designation",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/11209/medium/New_Project_-_2025-06-09T114545.620.png?1749469561",
-      "offerCount": 6,
+      "offerCount": 7,
       "couponCount": 1,
-      "dealCount": 5
+      "dealCount": 6
     },
     {
       "id": "my-trident",
@@ -1192,9 +1200,9 @@
       "id": "mycosiq",
       "name": "Mycosiq",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/20849/medium/Screenshot_2026-06-18_104707.png?1781779638",
-      "offerCount": 5,
+      "offerCount": 6,
       "couponCount": 0,
-      "dealCount": 5
+      "dealCount": 6
     },
     {
       "id": "mymuse",
@@ -1368,9 +1376,9 @@
       "id": "pandas-box",
       "name": "Pandas Box",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/80625/original/Screenshot_2026-09-15_121634.png?1789454995",
-      "offerCount": 5,
+      "offerCount": 7,
       "couponCount": 1,
-      "dealCount": 4
+      "dealCount": 6
     },
     {
       "id": "pantaloons",
@@ -1464,8 +1472,8 @@
       "id": "r-for-rabbit",
       "name": "R for Rabbit",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4726/medium/logo20250811-880075-5fgge5.jpg?1754923835",
-      "offerCount": 5,
-      "couponCount": 5,
+      "offerCount": 8,
+      "couponCount": 8,
       "dealCount": 0
     },
     {
@@ -1563,14 +1571,6 @@
       "offerCount": 40,
       "couponCount": 0,
       "dealCount": 40
-    },
-    {
-      "id": "sassafras",
-      "name": "Sassafras",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/5186/medium/New_Project_-_2023-04-06T150112.801.png?1680793296",
-      "offerCount": 4,
-      "couponCount": 0,
-      "dealCount": 4
     },
     {
       "id": "shapercult",
@@ -1720,9 +1720,9 @@
       "id": "sugar-cosmetics",
       "name": "Sugar Cosmetics",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/3666/medium/Sugar.png?1531928849",
-      "offerCount": 11,
-      "couponCount": 5,
-      "dealCount": 6
+      "offerCount": 12,
+      "couponCount": 4,
+      "dealCount": 8
     },
     {
       "id": "superbottoms",
@@ -2019,14 +2019,6 @@
       "offerCount": 10,
       "couponCount": 0,
       "dealCount": 10
-    },
-    {
-      "id": "wellbeing-nutrition",
-      "name": "Wellbeing Nutrition",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/4469/original/New_Project_-_2021-07-19T113839.854_%281%29.png?1626675015",
-      "offerCount": 30,
-      "couponCount": 6,
-      "dealCount": 24
     },
     {
       "id": "wishluck",

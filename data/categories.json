@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-23T22:53:29.520Z",
-  "effectiveDate": "2026-12-24",
+  "generatedAt": "2026-12-24T22:50:01.514Z",
+  "effectiveDate": "2026-12-25",
   "total": 19,
   "categories": [
     {
@@ -14,9 +14,9 @@
     {
       "id": "baby-and-kids",
       "name": "Baby & Kids",
-      "offerCount": 47,
+      "offerCount": 49,
       "couponCount": 33,
-      "dealCount": 14
+      "dealCount": 16
     },
     {
       "id": "books",
@@ -35,16 +35,16 @@
     {
       "id": "electronics",
       "name": "Electronics",
-      "offerCount": 154,
-      "couponCount": 26,
-      "dealCount": 128
+      "offerCount": 157,
+      "couponCount": 28,
+      "dealCount": 129
     },
     {
       "id": "entertainment",
       "name": "Entertainment",
-      "offerCount": 263,
-      "couponCount": 64,
-      "dealCount": 199
+      "offerCount": 254,
+      "couponCount": 62,
+      "dealCount": 192
     },
     {
       "id": "fashion",
@@ -63,16 +63,16 @@
     {
       "id": "flowers-and-gifts",
       "name": "Flowers & Gifts",
-      "offerCount": 52,
-      "couponCount": 7,
-      "dealCount": 45
+      "offerCount": 55,
+      "couponCount": 8,
+      "dealCount": 47
     },
     {
       "id": "food-and-grocery",
       "name": "Food & Grocery",
-      "offerCount": 279,
-      "couponCount": 70,
-      "dealCount": 209
+      "offerCount": 267,
+      "couponCount": 66,
+      "dealCount": 201
     },
     {
       "id": "gaming",
@@ -84,16 +84,16 @@
     {
       "id": "health-and-beauty",
       "name": "Health & Beauty",
-      "offerCount": 698,
-      "couponCount": 173,
-      "dealCount": 525
+      "offerCount": 680,
+      "couponCount": 171,
+      "dealCount": 509
     },
     {
       "id": "home-and-kitchen",
       "name": "Home & Kitchen",
-      "offerCount": 115,
+      "offerCount": 117,
       "couponCount": 14,
-      "dealCount": 101
+      "dealCount": 103
     },
     {
       "id": "mobiles",
@@ -112,9 +112,9 @@
     {
       "id": "services",
       "name": "Services",
-      "offerCount": 847,
-      "couponCount": 168,
-      "dealCount": 679
+      "offerCount": 838,
+      "couponCount": 167,
+      "dealCount": 671
     },
     {
       "id": "software",
@@ -133,8 +133,8 @@
     {
       "id": "travel",
       "name": "Travel",
-      "offerCount": 1182,
-      "couponCount": 620,
+      "offerCount": 1192,
+      "couponCount": 630,
       "dealCount": 562
     }
   ]
