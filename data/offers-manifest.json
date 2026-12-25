@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-24T22:50:01.514Z",
-  "effectiveDate": "2026-12-25",
+  "generatedAt": "2026-12-25T22:49:59.691Z",
+  "effectiveDate": "2026-12-26",
   "source": "source/offers.csv + Cuelinks /offers",
   "sourceRows": 1982,
   "partners": {
@@ -14,8 +14,8 @@
     "accessStatus": "open",
     "campaignsReturned": 1431,
     "campaignsReportedTotal": 1431,
-    "liveOffersReturned": 1128,
-    "liveOffersReportedTotal": 1128
+    "liveOffersReturned": 1125,
+    "liveOffersReportedTotal": 1125
   },
   "validation": {
     "csvCuelinksWithoutCampaignId": 0,
@@ -27,13 +27,13 @@
     "apiOffersWithoutCountry": 0,
     "apiOffersRejectedByDate": 15,
     "csvOffersPublished": 2045,
-    "apiOffersPublished": 2713,
-    "expandedOffersBeforeDedupe": 4758,
-    "activeOffersAfterDedupe": 4756
+    "apiOffersPublished": 2710,
+    "expandedOffersBeforeDedupe": 4755,
+    "activeOffersAfterDedupe": 4753
   },
-  "activeOffers": 4756,
-  "coupons": 1336,
-  "deals": 3420,
+  "activeOffers": 4753,
+  "coupons": 1334,
+  "deals": 3419,
   "merchants": 260,
   "categories": 19,
   "countries": 10,
@@ -82,9 +82,9 @@
       "iso": "IN",
       "name": "India",
       "slug": "india",
-      "offerCount": 1788,
-      "couponCount": 579,
-      "dealCount": 1209
+      "offerCount": 1785,
+      "couponCount": 577,
+      "dealCount": 1208
     },
     {
       "id": "110",

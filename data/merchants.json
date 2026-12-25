@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-24T22:50:01.514Z",
-  "effectiveDate": "2026-12-25",
+  "generatedAt": "2026-12-25T22:49:59.691Z",
+  "effectiveDate": "2026-12-26",
   "total": 260,
   "merchants": [
     {
@@ -64,8 +64,8 @@
       "id": "airindia",
       "name": "Airindia",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/5622/medium/New_Project_-_2024-03-20T124625.923.png?1710938813",
-      "offerCount": 31,
-      "couponCount": 7,
+      "offerCount": 30,
+      "couponCount": 6,
       "dealCount": 24
     },
     {
@@ -104,9 +104,9 @@
       "id": "akasa-air",
       "name": "Akasa Air",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/57507/medium/Screenshot_2026-05-21_153125.jpg?1779377765",
-      "offerCount": 6,
+      "offerCount": 5,
       "couponCount": 0,
-      "dealCount": 6
+      "dealCount": 5
     },
     {
       "id": "aldo",
@@ -776,8 +776,8 @@
       "id": "hyugalife",
       "name": "Hyugalife",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/5280/medium/logo20250811-2181357-1o3pevk.jpg?1754923504",
-      "offerCount": 20,
-      "couponCount": 4,
+      "offerCount": 19,
+      "couponCount": 3,
       "dealCount": 16
     },
     {
