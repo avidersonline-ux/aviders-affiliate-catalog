@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-25T22:49:59.691Z",
-  "effectiveDate": "2026-12-26",
+  "generatedAt": "2026-12-26T21:46:20.357Z",
+  "effectiveDate": "2026-12-27",
   "total": 19,
   "categories": [
     {
@@ -49,9 +49,9 @@
     {
       "id": "fashion",
       "name": "Fashion",
-      "offerCount": 696,
-      "couponCount": 125,
-      "dealCount": 571
+      "offerCount": 683,
+      "couponCount": 123,
+      "dealCount": 560
     },
     {
       "id": "finance",
@@ -63,9 +63,9 @@
     {
       "id": "flowers-and-gifts",
       "name": "Flowers & Gifts",
-      "offerCount": 55,
+      "offerCount": 54,
       "couponCount": 8,
-      "dealCount": 47
+      "dealCount": 46
     },
     {
       "id": "food-and-grocery",
@@ -84,9 +84,9 @@
     {
       "id": "health-and-beauty",
       "name": "Health & Beauty",
-      "offerCount": 680,
-      "couponCount": 171,
-      "dealCount": 509
+      "offerCount": 678,
+      "couponCount": 167,
+      "dealCount": 511
     },
     {
       "id": "home-and-kitchen",
@@ -112,9 +112,9 @@
     {
       "id": "services",
       "name": "Services",
-      "offerCount": 838,
-      "couponCount": 167,
-      "dealCount": 671
+      "offerCount": 833,
+      "couponCount": 163,
+      "dealCount": 670
     },
     {
       "id": "software",

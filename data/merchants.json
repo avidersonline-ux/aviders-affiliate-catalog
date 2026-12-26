@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-25T22:49:59.691Z",
-  "effectiveDate": "2026-12-26",
+  "generatedAt": "2026-12-26T21:46:20.357Z",
+  "effectiveDate": "2026-12-27",
   "total": 260,
   "merchants": [
     {
@@ -160,8 +160,8 @@
       "id": "biba",
       "name": "Biba",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/2172/medium/logo20250811-2184298-s4ecop.jpg?1754923730",
-      "offerCount": 12,
-      "couponCount": 1,
+      "offerCount": 11,
+      "couponCount": 0,
       "dealCount": 11
     },
     {
@@ -192,9 +192,9 @@
       "id": "bill",
       "name": "BILL",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/36210/original/bill-logo-png_seeklogo-619395.png?1763969311",
-      "offerCount": 80,
+      "offerCount": 70,
       "couponCount": 0,
-      "dealCount": 80
+      "dealCount": 70
     },
     {
       "id": "binge-movies-and-tv",
@@ -496,9 +496,9 @@
       "id": "earthrhythm",
       "name": "earthrhythm",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4559/medium/New_Project_-_2021-10-22T171721.728_%281%29.png?1634923136",
-      "offerCount": 4,
+      "offerCount": 6,
       "couponCount": 0,
-      "dealCount": 4
+      "dealCount": 6
     },
     {
       "id": "edx",
@@ -1032,8 +1032,8 @@
       "id": "libas",
       "name": "Libas",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4613/medium/logo20250811-2181357-1v0dscf.jpg?1754923613",
-      "offerCount": 11,
-      "couponCount": 1,
+      "offerCount": 10,
+      "couponCount": 0,
       "dealCount": 10
     },
     {
@@ -1184,9 +1184,9 @@
       "id": "my-designation",
       "name": "My Designation",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/11209/medium/New_Project_-_2025-06-09T114545.620.png?1749469561",
-      "offerCount": 7,
+      "offerCount": 6,
       "couponCount": 1,
-      "dealCount": 6
+      "dealCount": 5
     },
     {
       "id": "my-trident",
@@ -1384,8 +1384,8 @@
       "id": "pantaloons",
       "name": "Pantaloons",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/3941/medium/logo20250811-2184298-1k308c9.jpg?1754923651",
-      "offerCount": 9,
-      "couponCount": 4,
+      "offerCount": 6,
+      "couponCount": 1,
       "dealCount": 5
     },
     {
@@ -2032,9 +2032,9 @@
       "id": "world-of-asaya",
       "name": "World of Asaya",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/6458/medium/New_Project_-_2024-04-16T124642.979.png?1713271624",
-      "offerCount": 18,
+      "offerCount": 17,
       "couponCount": 0,
-      "dealCount": 18
+      "dealCount": 17
     },
     {
       "id": "world-of-warships",
