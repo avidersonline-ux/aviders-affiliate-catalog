@@ -1,8 +1,8 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-27T22:14:58.564Z",
-  "effectiveDate": "2026-12-28",
-  "total": 260,
+  "generatedAt": "2026-12-29T01:50:22.669Z",
+  "effectiveDate": "2026-12-29",
+  "total": 262,
   "merchants": [
     {
       "id": "360totalsecurity",
@@ -139,6 +139,14 @@
       "offerCount": 100,
       "couponCount": 0,
       "dealCount": 100
+    },
+    {
+      "id": "beardo",
+      "name": "Beardo",
+      "logoUrl": "https://cdn0.cuelinks.com/campaigns/2564/medium/beardo.png?1497020296",
+      "offerCount": 5,
+      "couponCount": 2,
+      "dealCount": 3
     },
     {
       "id": "bewakoof",
@@ -392,8 +400,8 @@
       "id": "decathlon",
       "name": "Decathlon",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/2248/original/download_%281%29.png?1473674858",
-      "offerCount": 8,
-      "couponCount": 2,
+      "offerCount": 7,
+      "couponCount": 1,
       "dealCount": 6
     },
     {
@@ -509,14 +517,6 @@
       "dealCount": 0
     },
     {
-      "id": "emergent",
-      "name": "Emergent",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/37356/medium/New_Project_-_2025-12-11T120447.562.png?1765454705",
-      "offerCount": 6,
-      "couponCount": 0,
-      "dealCount": 6
-    },
-    {
       "id": "essaydone",
       "name": "Essaydone",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/29491/original/New_Project_-_2025-11-27T174556.350.png?1764245774",
@@ -568,8 +568,8 @@
       "id": "firstcry",
       "name": "Firstcry",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/49/original/FC-Logo-big_store_tagline.png?1582718900",
-      "offerCount": 27,
-      "couponCount": 27,
+      "offerCount": 28,
+      "couponCount": 28,
       "dealCount": 0
     },
     {
@@ -776,8 +776,8 @@
       "id": "hyugalife",
       "name": "Hyugalife",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/5280/medium/logo20250811-2181357-1o3pevk.jpg?1754923504",
-      "offerCount": 19,
-      "couponCount": 3,
+      "offerCount": 21,
+      "couponCount": 5,
       "dealCount": 16
     },
     {
@@ -944,8 +944,8 @@
       "id": "klook",
       "name": "Klook",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/3553/medium/New_Project_-_2025-05-29T172428.907.png?1748539486",
-      "offerCount": 620,
-      "couponCount": 420,
+      "offerCount": 630,
+      "couponCount": 430,
       "dealCount": 200
     },
     {
@@ -1207,9 +1207,9 @@
     {
       "id": "mymuse",
       "name": "Mymuse",
-      "logoUrl": "https://cdn0.cuelinks.com/campaigns/5491/original/images.png?1693814580",
-      "offerCount": 24,
-      "couponCount": 9,
+      "logoUrl": "https://cdn0.cuelinks.com/campaigns/5491/medium/images.png?1693834380",
+      "offerCount": 25,
+      "couponCount": 10,
       "dealCount": 15
     },
     {
@@ -1314,6 +1314,14 @@
       "logoUrl": "https://cdn0.cuelinks.com/uploads/images/Placeholder-Campaign.png",
       "offerCount": 2,
       "couponCount": 2,
+      "dealCount": 0
+    },
+    {
+      "id": "one-science-nutrition",
+      "name": "One Science Nutrition",
+      "logoUrl": "https://cdn0.cuelinks.com/campaigns/86374/medium/Screenshot_2026-12-24_145636.png?1798124389",
+      "offerCount": 3,
+      "couponCount": 3,
       "dealCount": 0
     },
     {
@@ -1573,6 +1581,14 @@
       "dealCount": 40
     },
     {
+      "id": "sassafras",
+      "name": "Sassafras",
+      "logoUrl": "https://cdn0.cuelinks.com/campaigns/5186/medium/New_Project_-_2023-04-06T150112.801.png?1680793296",
+      "offerCount": 7,
+      "couponCount": 0,
+      "dealCount": 7
+    },
+    {
       "id": "shapercult",
       "name": "Shapercult",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/40426/medium/Screenshot_2026-09-23_121141.png?1790165720",
@@ -1720,9 +1736,9 @@
       "id": "sugar-cosmetics",
       "name": "Sugar Cosmetics",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/3666/medium/Sugar.png?1531928849",
-      "offerCount": 12,
-      "couponCount": 4,
-      "dealCount": 8
+      "offerCount": 14,
+      "couponCount": 5,
+      "dealCount": 9
     },
     {
       "id": "superbottoms",
@@ -1833,8 +1849,8 @@
       "name": "Timex",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/4638/medium/New_Project_-_2022-02-09T180721.963.png?1644430086",
       "offerCount": 16,
-      "couponCount": 6,
-      "dealCount": 10
+      "couponCount": 7,
+      "dealCount": 9
     },
     {
       "id": "titan-skinn",
