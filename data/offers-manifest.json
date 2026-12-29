@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-29T01:50:22.669Z",
-  "effectiveDate": "2026-12-29",
+  "generatedAt": "2026-12-29T23:32:27.420Z",
+  "effectiveDate": "2026-12-30",
   "source": "source/offers.csv + Cuelinks /offers",
   "sourceRows": 1982,
   "partners": {
@@ -12,29 +12,29 @@
   "cuelinks": {
     "apiBase": "https://developers.cuelinks.com/pub_api/v3",
     "accessStatus": "open",
-    "campaignsReturned": 1438,
-    "campaignsReportedTotal": 1438,
-    "liveOffersReturned": 1139,
-    "liveOffersReportedTotal": 1139
+    "campaignsReturned": 1441,
+    "campaignsReportedTotal": 1441,
+    "liveOffersReturned": 1153,
+    "liveOffersReportedTotal": 1153
   },
   "validation": {
     "csvCuelinksWithoutCampaignId": 0,
-    "csvCuelinksInactiveCampaign": 1146,
+    "csvCuelinksInactiveCampaign": 1148,
     "csvCuelinksWithoutCountry": 0,
     "csvCuelinksRejectedByDateOrStatus": 44,
     "csvNonCuelinksRejectedByDateOrStatus": 0,
     "apiOffersWithoutCampaign": 0,
     "apiOffersWithoutCountry": 0,
     "apiOffersRejectedByDate": 18,
-    "csvOffersPublished": 2047,
-    "apiOffersPublished": 2707,
-    "expandedOffersBeforeDedupe": 4754,
-    "activeOffersAfterDedupe": 4752
+    "csvOffersPublished": 2009,
+    "apiOffersPublished": 2667,
+    "expandedOffersBeforeDedupe": 4676,
+    "activeOffersAfterDedupe": 4674
   },
-  "activeOffers": 4752,
-  "coupons": 1339,
-  "deals": 3413,
-  "merchants": 262,
+  "activeOffers": 4674,
+  "coupons": 1336,
+  "deals": 3338,
+  "merchants": 267,
   "categories": 19,
   "countries": 10,
   "allowedCountries": [
@@ -55,90 +55,90 @@
       "iso": "CA",
       "name": "Canada",
       "slug": "canada",
-      "offerCount": 344,
-      "couponCount": 85,
-      "dealCount": 259
+      "offerCount": 334,
+      "couponCount": 84,
+      "dealCount": 250
     },
     {
       "id": "75",
       "iso": "FR",
       "name": "France",
       "slug": "france",
-      "offerCount": 330,
-      "couponCount": 85,
-      "dealCount": 245
+      "offerCount": 320,
+      "couponCount": 84,
+      "dealCount": 236
     },
     {
       "id": "57",
       "iso": "DE",
       "name": "Germany",
       "slug": "germany",
-      "offerCount": 330,
-      "couponCount": 84,
-      "dealCount": 246
+      "offerCount": 320,
+      "couponCount": 83,
+      "dealCount": 237
     },
     {
       "id": "252",
       "iso": "IN",
       "name": "India",
       "slug": "india",
-      "offerCount": 1798,
-      "couponCount": 582,
-      "dealCount": 1216
+      "offerCount": 1810,
+      "couponCount": 588,
+      "dealCount": 1222
     },
     {
       "id": "110",
       "iso": "IT",
       "name": "Italy",
       "slug": "italy",
-      "offerCount": 299,
-      "couponCount": 81,
-      "dealCount": 218
+      "offerCount": 289,
+      "couponCount": 80,
+      "dealCount": 209
     },
     {
       "id": "180",
       "iso": "PL",
       "name": "Poland",
       "slug": "poland",
-      "offerCount": 283,
-      "couponCount": 79,
-      "dealCount": 204
+      "offerCount": 273,
+      "couponCount": 78,
+      "dealCount": 195
     },
     {
       "id": "68",
       "iso": "ES",
       "name": "Spain",
       "slug": "spain",
-      "offerCount": 306,
-      "couponCount": 85,
-      "dealCount": 221
+      "offerCount": 296,
+      "couponCount": 84,
+      "dealCount": 212
     },
     {
       "id": "198",
       "iso": "SE",
       "name": "Sweden",
       "slug": "sweden",
-      "offerCount": 283,
-      "couponCount": 79,
-      "dealCount": 204
+      "offerCount": 273,
+      "couponCount": 78,
+      "dealCount": 195
     },
     {
       "id": "77",
       "iso": "GB",
       "name": "United Kingdom",
       "slug": "united-kingdom",
-      "offerCount": 371,
-      "couponCount": 85,
-      "dealCount": 286
+      "offerCount": 361,
+      "couponCount": 84,
+      "dealCount": 277
     },
     {
       "id": "233",
       "iso": "US",
       "name": "United States",
       "slug": "united-states",
-      "offerCount": 408,
-      "couponCount": 94,
-      "dealCount": 314
+      "offerCount": 398,
+      "couponCount": 93,
+      "dealCount": 305
     }
   ],
   "files": {
