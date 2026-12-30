@@ -1,10 +1,10 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-29T23:32:27.420Z",
-  "effectiveDate": "2026-12-30",
+  "generatedAt": "2026-12-30T23:35:59.462Z",
+  "effectiveDate": "2026-12-31",
   "kind": "coupons",
-  "total": 1336,
-  "coupons": 1336,
+  "total": 1340,
+  "coupons": 1340,
   "deals": 0,
   "countries": [
     {
@@ -24,8 +24,8 @@
       "id": "75",
       "name": "France",
       "slug": "france",
-      "offerCount": 84,
-      "couponCount": 84,
+      "offerCount": 83,
+      "couponCount": 83,
       "dealCount": 0,
       "chunks": [
         "data/catalog/coupons/fr/fr-001.json"
@@ -48,8 +48,8 @@
       "id": "252",
       "name": "India",
       "slug": "india",
-      "offerCount": 588,
-      "couponCount": 588,
+      "offerCount": 596,
+      "couponCount": 596,
       "dealCount": 0,
       "chunks": [
         "data/catalog/coupons/in/in-001.json"
@@ -60,8 +60,8 @@
       "id": "110",
       "name": "Italy",
       "slug": "italy",
-      "offerCount": 80,
-      "couponCount": 80,
+      "offerCount": 79,
+      "couponCount": 79,
       "dealCount": 0,
       "chunks": [
         "data/catalog/coupons/it/it-001.json"
@@ -72,8 +72,8 @@
       "id": "180",
       "name": "Poland",
       "slug": "poland",
-      "offerCount": 78,
-      "couponCount": 78,
+      "offerCount": 77,
+      "couponCount": 77,
       "dealCount": 0,
       "chunks": [
         "data/catalog/coupons/pl/pl-001.json"
@@ -84,8 +84,8 @@
       "id": "68",
       "name": "Spain",
       "slug": "spain",
-      "offerCount": 84,
-      "couponCount": 84,
+      "offerCount": 83,
+      "couponCount": 83,
       "dealCount": 0,
       "chunks": [
         "data/catalog/coupons/es/es-001.json"
@@ -96,8 +96,8 @@
       "id": "198",
       "name": "Sweden",
       "slug": "sweden",
-      "offerCount": 78,
-      "couponCount": 78,
+      "offerCount": 77,
+      "couponCount": 77,
       "dealCount": 0,
       "chunks": [
         "data/catalog/coupons/se/se-001.json"
@@ -120,8 +120,8 @@
       "id": "233",
       "name": "United States",
       "slug": "united-states",
-      "offerCount": 93,
-      "couponCount": 93,
+      "offerCount": 94,
+      "couponCount": 94,
       "dealCount": 0,
       "chunks": [
         "data/catalog/coupons/us/us-001.json"
