@@ -1,57 +1,57 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-30T23:35:59.462Z",
-  "effectiveDate": "2026-12-31",
+  "generatedAt": "2026-12-31T23:31:40.055Z",
+  "effectiveDate": "2027-01-01",
   "total": 19,
   "categories": [
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "offerCount": 38,
+      "offerCount": 37,
       "couponCount": 0,
-      "dealCount": 38
+      "dealCount": 37
     },
     {
       "id": "baby-and-kids",
       "name": "Baby & Kids",
-      "offerCount": 50,
-      "couponCount": 34,
-      "dealCount": 16
+      "offerCount": 28,
+      "couponCount": 16,
+      "dealCount": 12
     },
     {
       "id": "books",
       "name": "Books",
-      "offerCount": 62,
+      "offerCount": 35,
       "couponCount": 0,
-      "dealCount": 62
+      "dealCount": 35
     },
     {
       "id": "education",
       "name": "Education",
-      "offerCount": 59,
-      "couponCount": 17,
-      "dealCount": 42
+      "offerCount": 57,
+      "couponCount": 16,
+      "dealCount": 41
     },
     {
       "id": "electronics",
       "name": "Electronics",
-      "offerCount": 157,
-      "couponCount": 28,
-      "dealCount": 129
+      "offerCount": 116,
+      "couponCount": 12,
+      "dealCount": 104
     },
     {
       "id": "entertainment",
       "name": "Entertainment",
-      "offerCount": 262,
-      "couponCount": 61,
-      "dealCount": 201
+      "offerCount": 179,
+      "couponCount": 45,
+      "dealCount": 134
     },
     {
       "id": "fashion",
       "name": "Fashion",
-      "offerCount": 662,
-      "couponCount": 126,
-      "dealCount": 536
+      "offerCount": 460,
+      "couponCount": 100,
+      "dealCount": 360
     },
     {
       "id": "finance",
@@ -63,79 +63,79 @@
     {
       "id": "flowers-and-gifts",
       "name": "Flowers & Gifts",
-      "offerCount": 60,
-      "couponCount": 8,
-      "dealCount": 52
+      "offerCount": 47,
+      "couponCount": 6,
+      "dealCount": 41
     },
     {
       "id": "food-and-grocery",
       "name": "Food & Grocery",
-      "offerCount": 278,
-      "couponCount": 68,
-      "dealCount": 210
+      "offerCount": 213,
+      "couponCount": 50,
+      "dealCount": 163
     },
     {
       "id": "gaming",
       "name": "Gaming",
-      "offerCount": 89,
-      "couponCount": 19,
-      "dealCount": 70
+      "offerCount": 57,
+      "couponCount": 15,
+      "dealCount": 42
     },
     {
       "id": "health-and-beauty",
       "name": "Health & Beauty",
-      "offerCount": 708,
-      "couponCount": 179,
-      "dealCount": 529
+      "offerCount": 492,
+      "couponCount": 116,
+      "dealCount": 376
     },
     {
       "id": "home-and-kitchen",
       "name": "Home & Kitchen",
-      "offerCount": 96,
-      "couponCount": 14,
-      "dealCount": 82
+      "offerCount": 50,
+      "couponCount": 1,
+      "dealCount": 49
     },
     {
       "id": "mobiles",
       "name": "Mobiles",
-      "offerCount": 24,
+      "offerCount": 17,
       "couponCount": 1,
-      "dealCount": 23
+      "dealCount": 16
     },
     {
       "id": "others",
       "name": "Others",
-      "offerCount": 260,
-      "couponCount": 97,
-      "dealCount": 163
+      "offerCount": 157,
+      "couponCount": 28,
+      "dealCount": 129
     },
     {
       "id": "services",
       "name": "Services",
-      "offerCount": 874,
-      "couponCount": 170,
-      "dealCount": 704
+      "offerCount": 590,
+      "couponCount": 104,
+      "dealCount": 486
     },
     {
       "id": "software",
       "name": "Software",
-      "offerCount": 498,
-      "couponCount": 32,
-      "dealCount": 466
+      "offerCount": 330,
+      "couponCount": 11,
+      "dealCount": 319
     },
     {
       "id": "sports",
       "name": "Sports",
-      "offerCount": 200,
-      "couponCount": 66,
-      "dealCount": 134
+      "offerCount": 148,
+      "couponCount": 43,
+      "dealCount": 105
     },
     {
       "id": "travel",
       "name": "Travel",
-      "offerCount": 1191,
-      "couponCount": 625,
-      "dealCount": 566
+      "offerCount": 676,
+      "couponCount": 317,
+      "dealCount": 359
     }
   ]
 }
