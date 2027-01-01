@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-31T23:31:40.055Z",
-  "effectiveDate": "2027-01-01",
+  "generatedAt": "2027-01-01T23:33:19.601Z",
+  "effectiveDate": "2027-01-02",
   "total": 19,
   "categories": [
     {
@@ -84,8 +84,8 @@
     {
       "id": "health-and-beauty",
       "name": "Health & Beauty",
-      "offerCount": 492,
-      "couponCount": 116,
+      "offerCount": 489,
+      "couponCount": 113,
       "dealCount": 376
     },
     {
@@ -112,8 +112,8 @@
     {
       "id": "services",
       "name": "Services",
-      "offerCount": 590,
-      "couponCount": 104,
+      "offerCount": 589,
+      "couponCount": 103,
       "dealCount": 486
     },
     {
@@ -133,8 +133,8 @@
     {
       "id": "travel",
       "name": "Travel",
-      "offerCount": 676,
-      "couponCount": 317,
+      "offerCount": 666,
+      "couponCount": 307,
       "dealCount": 359
     }
   ]

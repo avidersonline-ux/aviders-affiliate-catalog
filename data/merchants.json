@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-31T23:31:40.055Z",
-  "effectiveDate": "2027-01-01",
+  "generatedAt": "2027-01-01T23:33:19.601Z",
+  "effectiveDate": "2027-01-02",
   "total": 254,
   "merchants": [
     {
@@ -232,8 +232,8 @@
       "id": "blackberrys",
       "name": "Blackberrys",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/2445/original/logo20250811-880075-lxteaz.jpg?1754903439",
-      "offerCount": 12,
-      "couponCount": 3,
+      "offerCount": 11,
+      "couponCount": 2,
       "dealCount": 9
     },
     {
@@ -928,8 +928,8 @@
       "id": "klook",
       "name": "Klook",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/3553/original/New_Project_-_2025-05-29T172428.907.png?1748519686",
-      "offerCount": 340,
-      "couponCount": 190,
+      "offerCount": 330,
+      "couponCount": 180,
       "dealCount": 150
     },
     {
@@ -1696,8 +1696,8 @@
       "id": "sugar-cosmetics",
       "name": "Sugar Cosmetics",
       "logoUrl": "https://cdn0.cuelinks.com/campaigns/3666/medium/Sugar.png?1531928849",
-      "offerCount": 9,
-      "couponCount": 4,
+      "offerCount": 7,
+      "couponCount": 2,
       "dealCount": 5
     },
     {
